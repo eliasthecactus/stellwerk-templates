@@ -13,8 +13,13 @@ let cookie = '';
 const call = async (method, url, body) => {
   const res = await fetch(base + url, {
     method,
-    headers: { 'content-type': 'application/json', 'x-requested-with': 'stellwerk-templates', cookie },
-    ...(body ? { body: JSON.stringify(body) } : {}),
+    headers: {
+      'x-requested-with': 'stellwerk-templates',
+      cookie,
+      // Only with a body: Stellwerk refuses an empty one that is announced as JSON.
+      ...(body && { 'content-type': 'application/json' }),
+    },
+    ...(body && { body: JSON.stringify(body) }),
   });
   const text = await res.text();
   if (!res.ok) throw new Error(`${method} ${url}: ${res.status} ${text}`);
