@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "continuity",
+  "controls": ["A.5.24", "A.5.29", "A.5.30", "A.8.6", "A.8.13", "A.8.14"],
+  "keywords": {
+    "en": ["BCM", "business impact analysis", "BIA", "RTO", "RPO", "MTPD", "exercise", "ISO 22301"],
+    "de": ["BCM", "Business-Impact-Analyse", "BIA", "RTO", "RPO", "MTPD", "Übung", "ISO 22301", "Notfallvorsorge"]
+  },
+  "data": { "doc_type": "policy" }
+}

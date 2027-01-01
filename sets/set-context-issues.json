@@ -1,0 +1,357 @@
+{
+  "register": "context_issues",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "governance",
+  "keywords": {
+    "en": [
+      "context",
+      "clause 4.1",
+      "SWOT",
+      "PESTEL",
+      "climate change"
+    ],
+    "de": [
+      "Kontext",
+      "Kapitel 4.1",
+      "SWOT",
+      "PESTEL",
+      "Klimawandel",
+      "Umfeld"
+    ]
+  },
+  "texts": {
+    "en": {
+      "title": "Internal and external issues",
+      "description": "14 issues that influence most management systems, from skills shortage to climate change, each with its effect on information security (ISO/IEC 27001, 4.1)."
+    },
+    "de": {
+      "title": "Interne und externe Themen",
+      "description": "14 Themen, welche die meisten Managementsysteme beeinflussen, vom Fachkräftemangel bis zum Klimawandel, je mit der Wirkung auf die Informationssicherheit (ISO/IEC 27001, 4.1)."
+    }
+  },
+  "entries": [
+    {
+      "key": "attacks",
+      "data": {
+        "kind": "external",
+        "category": "technological"
+      },
+      "texts": {
+        "en": {
+          "title": "Professional cyberattacks",
+          "data": {
+            "description": "Attackers work with a division of labour and choose targets by opportunity, not by size.",
+            "effect": "Detection, response and clean backups matter as much as prevention."
+          }
+        },
+        "de": {
+          "title": "Professionelle Cyberangriffe",
+          "data": {
+            "description": "Angreifer arbeiten arbeitsteilig und wählen Ziele nach Gelegenheit, nicht nach Grösse.",
+            "effect": "Erkennung, Reaktion und saubere Backups sind so wichtig wie Vorbeugung."
+          }
+        }
+      }
+    },
+    {
+      "key": "legislation",
+      "data": {
+        "kind": "external",
+        "category": "legal"
+      },
+      "texts": {
+        "en": {
+          "title": "New laws and duties to report",
+          "data": {
+            "description": "Data protection, cyber security and sector rules change, with short deadlines.",
+            "effect": "Obligations must be known, assigned and checked every year."
+          }
+        },
+        "de": {
+          "title": "Neue Gesetze und Meldepflichten",
+          "data": {
+            "description": "Datenschutz, Cybersicherheit und Branchenvorgaben ändern sich, mit kurzen Fristen.",
+            "effect": "Verpflichtungen müssen bekannt, zugeteilt und jährlich geprüft sein."
+          }
+        }
+      }
+    },
+    {
+      "key": "ai",
+      "data": {
+        "kind": "external",
+        "category": "technological"
+      },
+      "texts": {
+        "en": {
+          "title": "Artificial intelligence",
+          "data": {
+            "description": "Staff and suppliers use AI services, and attackers do as well.",
+            "effect": "Rules for use are needed, and deception becomes harder to recognise."
+          }
+        },
+        "de": {
+          "title": "Künstliche Intelligenz",
+          "data": {
+            "description": "Mitarbeitende und Lieferanten nutzen KI-Dienste, Angreifer ebenso.",
+            "effect": "Es braucht Regeln für die Nutzung, und Täuschungen sind schwerer zu erkennen."
+          }
+        }
+      }
+    },
+    {
+      "key": "cloud-dependence",
+      "data": {
+        "kind": "external",
+        "category": "economic"
+      },
+      "texts": {
+        "en": {
+          "title": "Dependence on a few cloud providers",
+          "data": {
+            "description": "Mail, files and sign-in depend on one provider, often abroad.",
+            "effect": "Outage, price and legal access must be part of the risk assessment."
+          }
+        },
+        "de": {
+          "title": "Abhängigkeit von wenigen Cloud-Anbietern",
+          "data": {
+            "description": "Mail, Dateien und Anmeldung hängen an einem Anbieter, oft im Ausland.",
+            "effect": "Ausfall, Preis und rechtlicher Zugriff gehören in die Risikobeurteilung."
+          }
+        }
+      }
+    },
+    {
+      "key": "geopolitics",
+      "data": {
+        "kind": "external",
+        "category": "political"
+      },
+      "texts": {
+        "en": {
+          "title": "Geopolitical tension",
+          "data": {
+            "description": "Conflicts affect supply chains, energy and the number of attacks.",
+            "effect": "Warnings of authorities and alternatives for suppliers gain weight."
+          }
+        },
+        "de": {
+          "title": "Geopolitische Spannungen",
+          "data": {
+            "description": "Konflikte wirken sich auf Lieferketten, Energie und die Zahl der Angriffe aus.",
+            "effect": "Warnungen der Behörden und Alternativen bei Lieferanten gewinnen an Gewicht."
+          }
+        }
+      }
+    },
+    {
+      "key": "climate",
+      "data": {
+        "kind": "external",
+        "category": "environmental"
+      },
+      "texts": {
+        "en": {
+          "title": "Climate change",
+          "data": {
+            "description": "Heat, heavy rain and storms become more frequent.",
+            "effect": "Cooling, location of server rooms and power supply must be checked."
+          }
+        },
+        "de": {
+          "title": "Klimawandel",
+          "data": {
+            "description": "Hitze, Starkregen und Stürme werden häufiger.",
+            "effect": "Kühlung, Lage der Serverräume und Stromversorgung müssen geprüft werden."
+          }
+        }
+      }
+    },
+    {
+      "key": "energy",
+      "data": {
+        "kind": "external",
+        "category": "economic"
+      },
+      "texts": {
+        "en": {
+          "title": "Security of energy supply",
+          "data": {
+            "description": "Power cuts or rationing are possible, above all in winter.",
+            "effect": "Critical processes need a plan for operation without mains power."
+          }
+        },
+        "de": {
+          "title": "Sicherheit der Energieversorgung",
+          "data": {
+            "description": "Stromausfälle oder eine Kontingentierung sind möglich, vor allem im Winter.",
+            "effect": "Kritische Prozesse brauchen einen Plan für den Betrieb ohne Netzstrom."
+          }
+        }
+      }
+    },
+    {
+      "key": "customer-requirements",
+      "data": {
+        "kind": "external",
+        "category": "economic"
+      },
+      "texts": {
+        "en": {
+          "title": "Security requirements of customers",
+          "data": {
+            "description": "Customers ask for certificates, questionnaires and clauses in contracts.",
+            "effect": "Evidence must be at hand, and promises must be known inside."
+          }
+        },
+        "de": {
+          "title": "Sicherheitsanforderungen der Kunden",
+          "data": {
+            "description": "Kunden verlangen Zertifikate, Fragebogen und Vertragsklauseln.",
+            "effect": "Nachweise müssen greifbar und Zusagen intern bekannt sein."
+          }
+        }
+      }
+    },
+    {
+      "key": "skills",
+      "data": {
+        "kind": "external",
+        "category": "social"
+      },
+      "texts": {
+        "en": {
+          "title": "Shortage of specialists",
+          "data": {
+            "description": "IT and security specialists are hard to find and to keep.",
+            "effect": "Deputies, documentation and external partners are needed."
+          }
+        },
+        "de": {
+          "title": "Fachkräftemangel",
+          "data": {
+            "description": "Fachleute für IT und Sicherheit sind schwer zu finden und zu halten.",
+            "effect": "Es braucht Stellvertretungen, Dokumentation und externe Partner."
+          }
+        }
+      }
+    },
+    {
+      "key": "remote-work",
+      "data": {
+        "kind": "internal",
+        "category": "organisational"
+      },
+      "texts": {
+        "en": {
+          "title": "Work from everywhere",
+          "data": {
+            "description": "Staff work at home, on the road and with mobile devices.",
+            "effect": "Protection must follow the device and the identity, not the building."
+          }
+        },
+        "de": {
+          "title": "Arbeit von überall",
+          "data": {
+            "description": "Mitarbeitende arbeiten zu Hause, unterwegs und mit mobilen Geräten.",
+            "effect": "Der Schutz muss dem Gerät und der Identität folgen, nicht dem Gebäude."
+          }
+        }
+      }
+    },
+    {
+      "key": "legacy",
+      "data": {
+        "kind": "internal",
+        "category": "technological"
+      },
+      "texts": {
+        "en": {
+          "title": "Old systems",
+          "data": {
+            "description": "Some applications or plants cannot be updated or replaced soon.",
+            "effect": "They need separation, monitoring and an accepted risk with an end date."
+          }
+        },
+        "de": {
+          "title": "Alte Systeme",
+          "data": {
+            "description": "Einzelne Anwendungen oder Anlagen lassen sich nicht bald aktualisieren oder ersetzen.",
+            "effect": "Sie brauchen Trennung, Überwachung und ein akzeptiertes Risiko mit Enddatum."
+          }
+        }
+      }
+    },
+    {
+      "key": "resources",
+      "data": {
+        "kind": "internal",
+        "category": "organisational"
+      },
+      "texts": {
+        "en": {
+          "title": "Limited time and money",
+          "data": {
+            "description": "Security competes with daily business and projects.",
+            "effect": "Measures are chosen by risk, and management decides openly what waits."
+          }
+        },
+        "de": {
+          "title": "Begrenzte Zeit und Mittel",
+          "data": {
+            "description": "Sicherheit steht im Wettbewerb mit Tagesgeschäft und Projekten.",
+            "effect": "Massnahmen werden nach Risiko gewählt, und die Geschäftsleitung entscheidet offen, was wartet."
+          }
+        }
+      }
+    },
+    {
+      "key": "culture",
+      "data": {
+        "kind": "internal",
+        "category": "people"
+      },
+      "texts": {
+        "en": {
+          "title": "Culture of openness about mistakes",
+          "data": {
+            "description": "Whether people report mistakes depends on how the last report was received.",
+            "effect": "Early reports decide how large an incident gets."
+          }
+        },
+        "de": {
+          "title": "Umgang mit Fehlern",
+          "data": {
+            "description": "Ob Fehler gemeldet werden, hängt davon ab, wie die letzte Meldung aufgenommen wurde.",
+            "effect": "Frühe Meldungen entscheiden, wie gross ein Vorfall wird."
+          }
+        }
+      }
+    },
+    {
+      "key": "growth",
+      "data": {
+        "kind": "internal",
+        "category": "organisational"
+      },
+      "texts": {
+        "en": {
+          "title": "Growth, moves and reorganisation",
+          "data": {
+            "description": "Sites, teams and systems are added, merged or given up.",
+            "effect": "Scope, access and responsibilities must be checked each time."
+          }
+        },
+        "de": {
+          "title": "Wachstum, Umzüge und Reorganisation",
+          "data": {
+            "description": "Standorte, Teams und Systeme kommen dazu, werden zusammengelegt oder aufgegeben.",
+            "effect": "Geltungsbereich, Zugriffe und Zuständigkeiten müssen jedes Mal geprüft werden."
+          }
+        }
+      }
+    }
+  ]
+}

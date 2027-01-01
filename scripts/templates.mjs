@@ -26,6 +26,73 @@ export const REGISTERS = {
   },
 };
 
+const YES_NO = [true, false];
+/**
+ * The registers a set of entries can be made for. `texts` are written in both languages, `data` is the same in both:
+ * a list of the values allowed, or the kind of value.
+ */
+export const SET_REGISTERS = {
+  threats: {
+    texts: ['description'],
+    data: {
+      kind: ['threat', 'weakness'],
+      code: 'string',
+      source: ['bsi', 'iso27005', 'own'],
+      affects_c: YES_NO,
+      affects_i: YES_NO,
+      affects_a: YES_NO,
+      typical_controls: 'string',
+    },
+    required: ['kind', 'code'],
+  },
+  interested_parties: {
+    texts: ['needs', 'how_addressed'],
+    data: {
+      kind: ['customer', 'employee', 'management', 'owner', 'authority', 'regulator', 'supplier', 'partner', 'insurer', 'public', 'other'],
+    },
+    required: ['kind'],
+  },
+  context_issues: {
+    texts: ['description', 'effect', 'response'],
+    data: {
+      kind: ['internal', 'external'],
+      category: ['political', 'economic', 'social', 'technological', 'legal', 'environmental', 'organisational', 'people'],
+    },
+    required: ['kind'],
+  },
+  objectives: { texts: ['description', 'measure', 'target', 'resources'], data: {}, required: [] },
+  trainings: {
+    texts: ['description', 'audience_note'],
+    data: {
+      kind: ['elearning', 'classroom', 'briefing', 'phishing', 'reading', 'exercise'],
+      mandatory: YES_NO,
+      management: YES_NO,
+      frequency: ['once', 'yearly', 'two_years'],
+      duration_minutes: 'number',
+    },
+    required: ['kind'],
+  },
+  bc_exercises: {
+    texts: ['scenario', 'objectives', 'participants'],
+    data: { kind: ['walkthrough', 'tabletop', 'simulation', 'restore', 'failover', 'full'] },
+    required: ['kind'],
+  },
+  audit_programme: {
+    texts: ['description', 'reason'],
+    data: {
+      type: ['internal', 'external', 'supplier', 'management_review'],
+      frequency: ['yearly', 'two_years', 'three_years', 'on_demand'],
+      criteria: 'string',
+    },
+    required: [],
+  },
+  processing_activities: {
+    texts: ['purpose', 'data_subjects', 'data_categories', 'recipients', 'retention', 'security_measures'],
+    data: { role: ['controller', 'joint', 'processor'], sensitive: YES_NO },
+    required: ['role', 'purpose'],
+  },
+};
+
 // How many controls each theme of Annex A of ISO/IEC 27001:2022 has.
 const ANNEX_A = { 5: 37, 6: 8, 7: 14, 8: 34 };
 const isControl = (v) => {
@@ -87,7 +154,92 @@ function textProblems(text, kind) {
   return found;
 }
 
-/** Reads `templates/`. Returns the templates as they go into the catalogue, and every problem found. */
+/** What templates and sets have in common. */
+function aboutProblems(about, topics, wrong) {
+  if (!Number.isInteger(about.version) || about.version < 1) wrong('version must be a whole number from 1');
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(about.updated ?? '') || Number.isNaN(Date.parse(about.updated)))
+    wrong('updated must be a day such as 2027-01-31');
+  if (!topics[about.topic]) wrong(`topic must be one of ${Object.keys(topics).join(', ')}`);
+  for (const l of LANGUAGES) {
+    if (!Array.isArray(about.keywords?.[l]) || !about.keywords[l].length) wrong(`keywords.${l} is missing`);
+    if (about.version > 1 && !about.changes?.[l]) wrong(`changes.${l} must say what version ${about.version} changes`);
+  }
+}
+
+/** Reads `sets/`: many small entries for a register, such as the threats of a catalogue, one file per set. */
+function readSets(root, topics, problems) {
+  const dir = path.join(root, 'sets');
+  if (!fs.existsSync(dir)) return [];
+  const sets = [];
+  for (const file of fs.readdirSync(dir).filter((f) => !f.startsWith('.')).sort()) {
+    const id = file.replace(/\.json$/, '');
+    const wrong = (what) => problems.push(`${file}: ${what}`);
+    if (!/^set-[a-z0-9-]{2,56}\.json$/.test(file)) wrong('the name must be set-… .json with small letters, digits and hyphens');
+    let set;
+    try {
+      set = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
+    } catch (e) {
+      wrong(e.message);
+      continue;
+    }
+    const known = ['register', 'version', 'updated', 'topic', 'keywords', 'texts', 'entries', 'changes'];
+    for (const k of Object.keys(set).filter((k) => !known.includes(k))) wrong(`unknown "${k}"`);
+    const register = SET_REGISTERS[set.register];
+    if (!register) {
+      wrong(`register must be one of ${Object.keys(SET_REGISTERS).join(', ')}`);
+      continue;
+    }
+    aboutProblems(set, topics, wrong);
+    if (!Array.isArray(set.entries) || !set.entries.length) {
+      wrong('entries are missing');
+      continue;
+    }
+    for (const l of LANGUAGES) {
+      const { title, description } = set.texts?.[l] ?? {};
+      if (!title || title.length > 120) wrong(`texts.${l}.title must be there and have at most 120 characters`);
+      if (!description || description.length > 300) wrong(`texts.${l}.description must be there and have at most 300 characters`);
+      for (const what of textProblems(`${title}\n${description}`, 'plain')) wrong(`${l}: title or description: ${what}`);
+    }
+    const seen = new Set();
+    for (const entry of set.entries) {
+      const here = (what) => wrong(`${entry.key ?? '?'}: ${what}`);
+      if (typeof entry.key !== 'string' || !entry.key || entry.key.length > 60) here('key is missing or too long');
+      const both = LANGUAGES.map((l) => entry.texts?.[l]);
+      if (both.some((t) => !t?.title || !t.data)) {
+        here('texts must have a title and data in both languages');
+        continue;
+      }
+      // Stellwerk sees by the title, or by the code, that an entry is there already.
+      for (const name of new Set([entry.key, ...both.map((t) => t.title)])) {
+        if (seen.has(name)) here(`"${name}" is there twice`);
+        seen.add(name);
+      }
+      for (const [k, v] of Object.entries(entry.data ?? {})) {
+        const allowed = register.data[k];
+        if (!allowed) here(`data.${k} is not known`);
+        else if (Array.isArray(allowed) ? !allowed.includes(v) : typeof v !== allowed) here(`data.${k} has a value that is not allowed`);
+      }
+      const numbers = String(entry.data?.typical_controls ?? '').split(/[\s,]+/).filter(Boolean);
+      for (const n of numbers.filter((n) => !isControl(`A.${n}`))) here(`${n} is not a control of Annex A`);
+      const [a, b] = both.map((t) => Object.keys(t.data).sort().join());
+      if (a !== b) here('both languages must have the same fields');
+      for (const k of register.required)
+        if (entry.data?.[k] === undefined && both.some((t) => !t.data[k])) here(`${k} is missing`);
+      for (const [i, l] of LANGUAGES.entries())
+        for (const [k, text] of [['title', both[i].title], ...Object.entries(both[i].data)]) {
+          if (k !== 'title' && !register.texts.includes(k)) here(`${l}.${k} is not known`);
+          if (!text || text.length > 1000) here(`${l}.${k} must be there and have at most 1000 characters`);
+          for (const what of textProblems(text, 'plain')) here(`${l}.${k}: ${what}`);
+          // Nobody is asked to fill these in, as a document asks for it.
+          if (/\[\[|\{\{/.test(text)) here(`${l}.${k}: a placeholder does not work in a set`);
+        }
+    }
+    sets.push({ id, ...Object.fromEntries(known.filter((k) => set[k] !== undefined).map((k) => [k, set[k]])) });
+  }
+  return sets;
+}
+
+/** Reads `templates/` and `sets/`. Returns them as they go into the catalogue, and every problem found. */
 export function readTemplates(root) {
   const problems = [];
   const topics = JSON.parse(fs.readFileSync(path.join(root, 'topics.json'), 'utf8'));
@@ -123,10 +275,7 @@ export function readTemplates(root) {
       wrong(`register must be one of ${Object.keys(REGISTERS).join(', ')}`);
       continue;
     }
-    if (!Number.isInteger(about.version) || about.version < 1) wrong('version must be a whole number from 1');
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(about.updated ?? '') || Number.isNaN(Date.parse(about.updated)))
-      wrong('updated must be a day such as 2027-01-31');
-    if (!topics[about.topic]) wrong(`topic must be one of ${Object.keys(topics).join(', ')}`);
+    aboutProblems(about, topics, wrong);
     const controls = about.controls ?? [];
     for (const c of controls.filter((c) => !isControl(c))) wrong(`${c} is not a control of Annex A`);
     if (new Set(controls).size !== controls.length) wrong('a control is named twice');
@@ -134,10 +283,6 @@ export function readTemplates(root) {
     for (const [k, v] of Object.entries(data))
       if (!register.data[k]?.includes(v)) wrong(`data.${k} must be one of ${register.data[k]?.join(', ') ?? 'nothing'}`);
     if (!data[register.type]) wrong(`data.${register.type} is missing`);
-    for (const l of LANGUAGES) {
-      if (!Array.isArray(about.keywords?.[l]) || !about.keywords[l].length) wrong(`keywords.${l} is missing`);
-      if (about.version > 1 && !about.changes?.[l]) wrong(`changes.${l} must say what version ${about.version} changes`);
-    }
 
     const texts = {};
     for (const l of LANGUAGES) {
@@ -181,7 +326,8 @@ export function readTemplates(root) {
       ...(about.version > 1 ? { changes: about.changes } : {}),
     });
   }
-  return { topics, templates, problems };
+  const sets = readSets(root, topics, problems);
+  return { topics, templates, sets, problems };
 }
 
 /**
@@ -190,7 +336,7 @@ export function readTemplates(root) {
  */
 export function versionProblems(before, now) {
   const problems = [];
-  const content = (t) => JSON.stringify([t.register, t.data, LANGUAGES.map((l) => t.texts[l].data)]);
+  const content = (t) => JSON.stringify([t.register, t.data, t.entries, LANGUAGES.map((l) => t.texts[l].data)]);
   for (const t of now) {
     const old = before.find((x) => x.id === t.id);
     if (!old || content(old) === content(t)) continue;

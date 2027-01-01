@@ -94,6 +94,55 @@ test('a changed text needs a new version, a new keyword does not', () => {
   assert.equal(versionProblems([t(1, 'x')], []).length, 1);
 });
 
+test('a set of entries is checked as strictly as a template', () => {
+  const entry = (key, more = {}) => ({
+    key,
+    data: { kind: 'weakness', code: key },
+    texts: { en: { title: `${key} en`, data: { description: 'x' } }, de: { title: `${key} de`, data: { description: 'x' } } },
+    ...more,
+  });
+  const set = (entries, more = {}) => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'sets-'));
+    try {
+      fs.cpSync(path.join(root, 'topics.json'), path.join(dir, 'topics.json'));
+      for (const d of ['templates', 'sets']) fs.mkdirSync(path.join(dir, d));
+      const texts = { title: 'T', description: 'D' };
+      const { version, updated, topic, keywords } = about;
+      const file = { register: 'threats', version, updated, topic, keywords, texts: { en: texts, de: texts }, entries, ...more };
+      fs.writeFileSync(path.join(dir, 'sets', 'set-test.json'), JSON.stringify(file));
+      return readTemplates(dir).problems.map((p) => p.replace('set-test.json: ', ''));
+    } finally {
+      fs.rmSync(dir, { recursive: true });
+    }
+  };
+  const one = (found, what) => assert.ok(found.some((p) => p.includes(what)), `${what}: ${found.join(' | ') || 'nothing'}`);
+  const said = (title, description) => ({ title, data: { description } });
+  assert.deepEqual(set([entry('W 1'), entry('W 2')]), []);
+  one(set([]), 'entries are missing');
+  one(set([entry('W 1')], { register: 'policies' }), 'register must be one of');
+  one(set([entry('W 1'), entry('W 1')]), '"W 1" is there twice');
+  one(set([entry('W 1', { data: { kind: 'hazard', code: 'W 1' } })]), 'data.kind has a value');
+  one(set([entry('W 1', { data: { kind: 'weakness', code: 'W 1', colour: 'red' } })]), 'data.colour is not known');
+  one(set([entry('W 1', { data: { kind: 'weakness', code: 'W 1', typical_controls: '9.9' } })]), '9.9 is not a control');
+  one(set([entry('W 1', { data: { kind: 'weakness' } })]), 'code is missing');
+  one(set([entry('W 1', { texts: { en: said('A', 'x') } })]), 'both languages');
+  one(set([entry('W 1', { texts: { en: said('A', 'x'), de: { title: 'B', data: {} } } })]), 'the same fields');
+  one(set([entry('W 1', { texts: { en: said('A', 'x'), de: said('B', 'Stra\u00dfe') } })]), 'a sharp s');
+  one(set([entry('W 1', { texts: { en: said('A', '[[name]]'), de: said('B', '[[Name]]') } })]), 'a placeholder');
+});
+
+test('a changed entry needs a new version of its set', () => {
+  const s = (version, entries) => ({ id: 's', version, register: 'threats', entries, texts: { en: {}, de: {} } });
+  assert.equal(versionProblems([s(1, ['x'])], [s(1, ['x', 'y'])]).length, 1);
+  assert.deepEqual(versionProblems([s(1, ['x'])], [s(2, ['x', 'y'])]), []);
+});
+
+test('every control of Annex A is named by a template', () => {
+  const named = new Set(readTemplates(root).templates.flatMap((t) => t.controls));
+  const all = [37, 8, 14, 34].flatMap((n, i) => Array.from({ length: n }, (_, k) => `A.${i + 5}.${k + 1}`));
+  assert.deepEqual(all.filter((c) => !named.has(c)), []);
+});
+
 test('a sealed catalogue is known by its key and no longer valid when a letter changes', () => {
   const pair = () => {
     const { publicKey, privateKey } = crypto.generateKeyPairSync('ed25519');

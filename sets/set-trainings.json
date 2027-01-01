@@ -1,0 +1,281 @@
+{
+  "register": "trainings",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "people",
+  "keywords": {
+    "en": [
+      "awareness",
+      "courses",
+      "A.6.3",
+      "learning",
+      "clause 7.2"
+    ],
+    "de": [
+      "Sensibilisierung",
+      "Kurse",
+      "A.6.3",
+      "Lernen",
+      "Kapitel 7.2"
+    ]
+  },
+  "texts": {
+    "en": {
+      "title": "Training topics",
+      "description": "10 trainings to plan a year with, from the first day at work to administrators and management, each with its content and audience."
+    },
+    "de": {
+      "title": "Schulungsthemen",
+      "description": "10 Schulungen für die Jahresplanung, vom ersten Arbeitstag bis zu Administratoren und Geschäftsleitung, je mit Inhalt und Zielgruppe."
+    }
+  },
+  "entries": [
+    {
+      "key": "first-day",
+      "data": {
+        "kind": "briefing",
+        "mandatory": true,
+        "frequency": "once",
+        "duration_minutes": 30
+      },
+      "texts": {
+        "en": {
+          "title": "Security on the first day",
+          "data": {
+            "description": "Sign-in and MFA, clean desk, what may be stored where, how and where to report.",
+            "audience_note": "Everybody who starts"
+          }
+        },
+        "de": {
+          "title": "Sicherheit am ersten Arbeitstag",
+          "data": {
+            "description": "Anmeldung und MFA, aufgeräumter Arbeitsplatz, was wo gespeichert werden darf, wie und wo man meldet.",
+            "audience_note": "Alle neuen Mitarbeitenden"
+          }
+        }
+      }
+    },
+    {
+      "key": "basics",
+      "data": {
+        "kind": "elearning",
+        "mandatory": true,
+        "frequency": "yearly",
+        "duration_minutes": 30
+      },
+      "texts": {
+        "en": {
+          "title": "Information security basics",
+          "data": {
+            "description": "Phishing, passwords, classification, mobile work, reporting, with examples from the past year.",
+            "audience_note": "All staff"
+          }
+        },
+        "de": {
+          "title": "Grundlagen der Informationssicherheit",
+          "data": {
+            "description": "Phishing, Passwörter, Klassifizierung, mobiles Arbeiten, Melden, mit Beispielen aus dem vergangenen Jahr.",
+            "audience_note": "Alle Mitarbeitenden"
+          }
+        }
+      }
+    },
+    {
+      "key": "phishing",
+      "data": {
+        "kind": "phishing",
+        "frequency": "yearly"
+      },
+      "texts": {
+        "en": {
+          "title": "Phishing simulation",
+          "data": {
+            "description": "A harmless phishing mail shows how reporting works. Results are evaluated by team and not by person.",
+            "audience_note": "All staff with a mailbox"
+          }
+        },
+        "de": {
+          "title": "Phishing-Simulation",
+          "data": {
+            "description": "Eine harmlose Phishing-Mail zeigt, wie das Melden funktioniert. Ausgewertet wird nach Team und nicht nach Person.",
+            "audience_note": "Alle Mitarbeitenden mit Postfach"
+          }
+        }
+      }
+    },
+    {
+      "key": "data-protection",
+      "data": {
+        "kind": "elearning",
+        "mandatory": true,
+        "frequency": "two_years",
+        "duration_minutes": 30
+      },
+      "texts": {
+        "en": {
+          "title": "Data protection in daily work",
+          "data": {
+            "description": "What personal data is, principles, requests for information, breaches and the first steps.",
+            "audience_note": "All staff who handle personal data"
+          }
+        },
+        "de": {
+          "title": "Datenschutz im Arbeitsalltag",
+          "data": {
+            "description": "Was Personendaten sind, Grundsätze, Auskunftsbegehren, Verletzungen und die ersten Schritte.",
+            "audience_note": "Alle Mitarbeitenden, die Personendaten bearbeiten"
+          }
+        }
+      }
+    },
+    {
+      "key": "payment-fraud",
+      "data": {
+        "kind": "briefing",
+        "mandatory": true,
+        "frequency": "yearly",
+        "duration_minutes": 45
+      },
+      "texts": {
+        "en": {
+          "title": "Payment fraud",
+          "data": {
+            "description": "False bosses, changed bank details, faked voices, calling back and the four-eyes principle.",
+            "audience_note": "Finance, assistants, management"
+          }
+        },
+        "de": {
+          "title": "Zahlungsbetrug",
+          "data": {
+            "description": "Falsche Vorgesetzte, geänderte Bankverbindungen, gefälschte Stimmen, Rückruf und Vier-Augen-Prinzip.",
+            "audience_note": "Finanzen, Assistenz, Geschäftsleitung"
+          }
+        }
+      }
+    },
+    {
+      "key": "administrators",
+      "data": {
+        "kind": "classroom",
+        "mandatory": true,
+        "frequency": "yearly",
+        "duration_minutes": 120
+      },
+      "texts": {
+        "en": {
+          "title": "Secure administration",
+          "data": {
+            "description": "Separate accounts, hardening, logs, secrets, and the first 15 minutes of the most important playbooks.",
+            "audience_note": "Administrators"
+          }
+        },
+        "de": {
+          "title": "Sichere Administration",
+          "data": {
+            "description": "Getrennte Konten, Härtung, Protokolle, Zugangsdaten und die ersten 15 Minuten der wichtigsten Playbooks.",
+            "audience_note": "Administratorinnen und Administratoren"
+          }
+        }
+      }
+    },
+    {
+      "key": "development",
+      "data": {
+        "kind": "classroom",
+        "mandatory": true,
+        "frequency": "yearly",
+        "duration_minutes": 180
+      },
+      "texts": {
+        "en": {
+          "title": "Secure development",
+          "data": {
+            "description": "Common errors, checking input, components, secrets, reviews and tests.",
+            "audience_note": "Developers"
+          }
+        },
+        "de": {
+          "title": "Sichere Entwicklung",
+          "data": {
+            "description": "Häufige Fehler, Prüfung von Eingaben, Komponenten, Zugangsdaten, Reviews und Tests.",
+            "audience_note": "Entwicklerinnen und Entwickler"
+          }
+        }
+      }
+    },
+    {
+      "key": "management",
+      "data": {
+        "kind": "briefing",
+        "mandatory": true,
+        "management": true,
+        "frequency": "yearly",
+        "duration_minutes": 90
+      },
+      "texts": {
+        "en": {
+          "title": "Information security for management",
+          "data": {
+            "description": "Responsibility, risks and decisions, duties to report, role in a crisis.",
+            "audience_note": "Management and board"
+          }
+        },
+        "de": {
+          "title": "Informationssicherheit für die Geschäftsleitung",
+          "data": {
+            "description": "Verantwortung, Risiken und Entscheide, Meldepflichten, Rolle in der Krise.",
+            "audience_note": "Geschäftsleitung und Verwaltungsrat"
+          }
+        }
+      }
+    },
+    {
+      "key": "crisis-team",
+      "data": {
+        "kind": "exercise",
+        "frequency": "yearly",
+        "duration_minutes": 180
+      },
+      "texts": {
+        "en": {
+          "title": "Exercise for the crisis team",
+          "data": {
+            "description": "A scenario played at the table: alarm, first meeting, decisions, communication.",
+            "audience_note": "Members of the crisis team and deputies"
+          }
+        },
+        "de": {
+          "title": "Übung für den Krisenstab",
+          "data": {
+            "description": "Ein Szenario am Tisch durchgespielt: Alarmierung, erste Sitzung, Entscheide, Kommunikation.",
+            "audience_note": "Mitglieder des Krisenstabs und Stellvertretungen"
+          }
+        }
+      }
+    },
+    {
+      "key": "ai",
+      "data": {
+        "kind": "elearning",
+        "frequency": "yearly",
+        "duration_minutes": 30
+      },
+      "texts": {
+        "en": {
+          "title": "Using artificial intelligence safely",
+          "data": {
+            "description": "Approved services, what must not be entered, checking results, recognising faked voices and images.",
+            "audience_note": "All staff who use AI services"
+          }
+        },
+        "de": {
+          "title": "Künstliche Intelligenz sicher nutzen",
+          "data": {
+            "description": "Freigegebene Dienste, was nicht eingegeben werden darf, Ergebnisse prüfen, gefälschte Stimmen und Bilder erkennen.",
+            "audience_note": "Alle Mitarbeitenden, die KI-Dienste nutzen"
+          }
+        }
+      }
+    }
+  ]
+}

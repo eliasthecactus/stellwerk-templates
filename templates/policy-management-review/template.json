@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "governance",
+  "controls": ["A.5.1", "A.5.4", "A.5.35", "A.5.36"],
+  "keywords": {
+    "en": ["management review", "ISO 27001 9.3", "agenda", "minutes", "top management"],
+    "de": ["Management-Review", "ISO 27001 9.3", "Traktandenliste", "Protokoll", "oberste Leitung"]
+  },
+  "data": { "doc_type": "procedure" }
+}

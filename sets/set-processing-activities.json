@@ -1,0 +1,372 @@
+{
+  "register": "processing_activities",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "privacy",
+  "keywords": {
+    "en": [
+      "DSG Art. 12",
+      "GDPR Art. 30",
+      "records of processing",
+      "register",
+      "personal data"
+    ],
+    "de": [
+      "DSG Art. 12",
+      "DSGVO Art. 30",
+      "Verarbeitungsverzeichnis",
+      "Bearbeitungsverzeichnis",
+      "Personendaten"
+    ]
+  },
+  "texts": {
+    "en": {
+      "title": "Typical processing activities",
+      "description": "12 activities most organisations have, from payroll to video surveillance, as drafts for the register under DSG Art. 12 and GDPR Art. 30. Adapt each of them to what you really do."
+    },
+    "de": {
+      "title": "Typische Bearbeitungstätigkeiten",
+      "description": "12 Tätigkeiten, die es in den meisten Organisationen gibt, vom Lohn bis zur Videoüberwachung, als Entwürfe für das Verzeichnis nach DSG Art. 12 und DSGVO Art. 30. Passen Sie jede an das an, was Sie wirklich tun."
+    }
+  },
+  "entries": [
+    {
+      "key": "hr",
+      "data": {
+        "role": "controller",
+        "sensitive": true
+      },
+      "texts": {
+        "en": {
+          "title": "Personnel administration",
+          "data": {
+            "purpose": "Carrying out the employment: contract, absences, appraisal, references.",
+            "data_subjects": "Employees, former employees",
+            "data_categories": "Identity, contact, contract, working time, absences and illness, appraisals.",
+            "recipients": "Social insurance, pension fund, accident insurance, authorities.",
+            "retention": "To be decided: years after leaving, by kind of document"
+          }
+        },
+        "de": {
+          "title": "Personaladministration",
+          "data": {
+            "purpose": "Durchführung des Arbeitsverhältnisses: Vertrag, Absenzen, Beurteilung, Zeugnis.",
+            "data_subjects": "Mitarbeitende, ehemalige Mitarbeitende",
+            "data_categories": "Identität, Kontakt, Vertrag, Arbeitszeit, Absenzen und Krankheit, Beurteilungen.",
+            "recipients": "Sozialversicherungen, Pensionskasse, Unfallversicherung, Behörden.",
+            "retention": "Noch festzulegen: Jahre nach dem Austritt, je nach Unterlage"
+          }
+        }
+      }
+    },
+    {
+      "key": "payroll",
+      "data": {
+        "role": "controller"
+      },
+      "texts": {
+        "en": {
+          "title": "Payroll",
+          "data": {
+            "purpose": "Calculating and paying salaries, social security, withholding tax.",
+            "data_subjects": "Employees",
+            "data_categories": "Salary, bank details, OASI number, family status, children.",
+            "recipients": "Bank, compensation office, tax authorities, payroll provider.",
+            "retention": "10 years from the end of the financial year (OR Art. 958f)"
+          }
+        },
+        "de": {
+          "title": "Lohnbuchhaltung",
+          "data": {
+            "purpose": "Berechnung und Auszahlung der Löhne, Sozialversicherungen, Quellensteuer.",
+            "data_subjects": "Mitarbeitende",
+            "data_categories": "Lohn, Bankverbindung, AHV-Nummer, Zivilstand, Kinder.",
+            "recipients": "Bank, Ausgleichskasse, Steuerbehörden, Lohnanbieter.",
+            "retention": "10 Jahre ab Ende des Geschäftsjahres (OR Art. 958f)"
+          }
+        }
+      }
+    },
+    {
+      "key": "recruiting",
+      "data": {
+        "role": "controller"
+      },
+      "texts": {
+        "en": {
+          "title": "Recruiting",
+          "data": {
+            "purpose": "Selecting people for open positions.",
+            "data_subjects": "Applicants",
+            "data_categories": "Application, CV, references, notes on interviews.",
+            "recipients": "Provider of the application platform.",
+            "retention": "Until the position is filled, longer only with consent"
+          }
+        },
+        "de": {
+          "title": "Rekrutierung",
+          "data": {
+            "purpose": "Auswahl von Personen für offene Stellen.",
+            "data_subjects": "Bewerbende",
+            "data_categories": "Bewerbung, Lebenslauf, Zeugnisse, Gesprächsnotizen.",
+            "recipients": "Anbieter der Bewerbungsplattform.",
+            "retention": "Bis zur Besetzung der Stelle, länger nur mit Einwilligung"
+          }
+        }
+      }
+    },
+    {
+      "key": "customers",
+      "data": {
+        "role": "controller"
+      },
+      "texts": {
+        "en": {
+          "title": "Customer administration",
+          "data": {
+            "purpose": "Offers, contracts, support and care of customers.",
+            "data_subjects": "Customers, contacts at companies",
+            "data_categories": "Contact, contracts, orders, correspondence.",
+            "recipients": "Provider of the CRM.",
+            "retention": "To be decided: years after the last contact"
+          }
+        },
+        "de": {
+          "title": "Kundenverwaltung",
+          "data": {
+            "purpose": "Offerten, Verträge, Support und Betreuung der Kunden.",
+            "data_subjects": "Kundinnen und Kunden, Kontaktpersonen in Firmen",
+            "data_categories": "Kontakt, Verträge, Bestellungen, Korrespondenz.",
+            "recipients": "Anbieter des CRM.",
+            "retention": "Noch festzulegen: Jahre nach dem letzten Kontakt"
+          }
+        }
+      }
+    },
+    {
+      "key": "accounting",
+      "data": {
+        "role": "controller"
+      },
+      "texts": {
+        "en": {
+          "title": "Accounting and invoices",
+          "data": {
+            "purpose": "Keeping the books, sending and paying invoices, debt collection.",
+            "data_subjects": "Customers, suppliers",
+            "data_categories": "Name, address, bank details, invoices, payments.",
+            "recipients": "Bank, auditors, tax authorities, collection agency.",
+            "retention": "10 years from the end of the financial year (OR Art. 958f)"
+          }
+        },
+        "de": {
+          "title": "Buchhaltung und Rechnungen",
+          "data": {
+            "purpose": "Buchführung, Rechnungen stellen und bezahlen, Inkasso.",
+            "data_subjects": "Kundinnen und Kunden, Lieferanten",
+            "data_categories": "Name, Adresse, Bankverbindung, Rechnungen, Zahlungen.",
+            "recipients": "Bank, Revisionsstelle, Steuerbehörden, Inkassobüro.",
+            "retention": "10 Jahre ab Ende des Geschäftsjahres (OR Art. 958f)"
+          }
+        }
+      }
+    },
+    {
+      "key": "newsletter",
+      "data": {
+        "role": "controller"
+      },
+      "texts": {
+        "en": {
+          "title": "Newsletter and marketing",
+          "data": {
+            "purpose": "Informing interested people about offers and events.",
+            "data_subjects": "Subscribers, customers",
+            "data_categories": "Name, mail address, consent, opened mails.",
+            "recipients": "Provider of the newsletter service.",
+            "retention": "Until the person unsubscribes"
+          }
+        },
+        "de": {
+          "title": "Newsletter und Marketing",
+          "data": {
+            "purpose": "Information interessierter Personen über Angebote und Anlässe.",
+            "data_subjects": "Abonnierende, Kundinnen und Kunden",
+            "data_categories": "Name, Mailadresse, Einwilligung, geöffnete Mails.",
+            "recipients": "Anbieter des Newsletter-Dienstes.",
+            "retention": "Bis zur Abmeldung"
+          }
+        }
+      }
+    },
+    {
+      "key": "website",
+      "data": {
+        "role": "controller"
+      },
+      "texts": {
+        "en": {
+          "title": "Website",
+          "data": {
+            "purpose": "Running the website, answering enquiries, statistics.",
+            "data_subjects": "Visitors of the website",
+            "data_categories": "IP address, pages visited, content of the contact form, cookies.",
+            "recipients": "Hosting provider, statistics service.",
+            "retention": "To be decided: days for logs, months for enquiries"
+          }
+        },
+        "de": {
+          "title": "Website",
+          "data": {
+            "purpose": "Betrieb der Website, Beantwortung von Anfragen, Statistik.",
+            "data_subjects": "Besucherinnen und Besucher der Website",
+            "data_categories": "IP-Adresse, besuchte Seiten, Inhalt des Kontaktformulars, Cookies.",
+            "recipients": "Hosting-Anbieter, Statistikdienst.",
+            "retention": "Noch festzulegen: Tage für Protokolle, Monate für Anfragen"
+          }
+        }
+      }
+    },
+    {
+      "key": "it-logs",
+      "data": {
+        "role": "controller"
+      },
+      "texts": {
+        "en": {
+          "title": "IT operations and logs",
+          "data": {
+            "purpose": "Operation and security of the systems, investigation of incidents.",
+            "data_subjects": "Users of our systems",
+            "data_categories": "Accounts, devices, sign-ins, access and network logs.",
+            "recipients": "IT service provider.",
+            "retention": "To be decided: months, as in the logging policy"
+          }
+        },
+        "de": {
+          "title": "IT-Betrieb und Protokolle",
+          "data": {
+            "purpose": "Betrieb und Sicherheit der Systeme, Untersuchung von Vorfällen.",
+            "data_subjects": "Benutzerinnen und Benutzer unserer Systeme",
+            "data_categories": "Konten, Geräte, Anmeldungen, Zugriffs- und Netzwerkprotokolle.",
+            "recipients": "IT-Dienstleister.",
+            "retention": "Noch festzulegen: Monate, gemäss Protokollierungsrichtlinie"
+          }
+        }
+      }
+    },
+    {
+      "key": "visitors",
+      "data": {
+        "role": "controller"
+      },
+      "texts": {
+        "en": {
+          "title": "Visitors and access to buildings",
+          "data": {
+            "purpose": "Security of buildings and people, proof of who was on site.",
+            "data_subjects": "Visitors, employees, external staff",
+            "data_categories": "Name, company, host, time, badge, doors used.",
+            "recipients": "Security service.",
+            "retention": "To be decided: months"
+          }
+        },
+        "de": {
+          "title": "Besucher und Zutritt",
+          "data": {
+            "purpose": "Sicherheit von Gebäuden und Personen, Nachweis, wer vor Ort war.",
+            "data_subjects": "Besucherinnen und Besucher, Mitarbeitende, externe Personen",
+            "data_categories": "Name, Firma, Gastgeber, Zeit, Badge, benutzte Türen.",
+            "recipients": "Sicherheitsdienst.",
+            "retention": "Noch festzulegen: Monate"
+          }
+        }
+      }
+    },
+    {
+      "key": "video",
+      "data": {
+        "role": "controller"
+      },
+      "texts": {
+        "en": {
+          "title": "Video surveillance",
+          "data": {
+            "purpose": "Protection from break-ins and damage, evidence.",
+            "data_subjects": "Everybody in the area of the cameras",
+            "data_categories": "Recordings with date, time and place.",
+            "recipients": "Police and prosecution in the case of an incident.",
+            "retention": "To be decided: hours or days, as short as possible"
+          }
+        },
+        "de": {
+          "title": "Videoüberwachung",
+          "data": {
+            "purpose": "Schutz vor Einbruch und Sachbeschädigung, Beweise.",
+            "data_subjects": "Alle Personen im Bereich der Kameras",
+            "data_categories": "Aufnahmen mit Datum, Zeit und Ort.",
+            "recipients": "Polizei und Staatsanwaltschaft bei einem Vorfall.",
+            "retention": "Noch festzulegen: Stunden oder Tage, so kurz wie möglich"
+          }
+        }
+      }
+    },
+    {
+      "key": "training",
+      "data": {
+        "role": "controller"
+      },
+      "texts": {
+        "en": {
+          "title": "Training and proof of competence",
+          "data": {
+            "purpose": "Planning trainings and proving that they were attended.",
+            "data_subjects": "Employees, external staff",
+            "data_categories": "Name, function, trainings, results.",
+            "recipients": "Provider of the learning platform.",
+            "retention": "To be decided: years after leaving"
+          }
+        },
+        "de": {
+          "title": "Schulung und Kompetenznachweise",
+          "data": {
+            "purpose": "Planung von Schulungen und Nachweis der Teilnahme.",
+            "data_subjects": "Mitarbeitende, externe Personen",
+            "data_categories": "Name, Funktion, Schulungen, Ergebnisse.",
+            "recipients": "Anbieter der Lernplattform.",
+            "retention": "Noch festzulegen: Jahre nach dem Austritt"
+          }
+        }
+      }
+    },
+    {
+      "key": "incidents",
+      "data": {
+        "role": "controller",
+        "sensitive": true
+      },
+      "texts": {
+        "en": {
+          "title": "Security incidents and accidents",
+          "data": {
+            "purpose": "Handling and proving incidents and accidents, duties to report.",
+            "data_subjects": "People who report or are affected",
+            "data_categories": "Name, what happened, injuries, evidence.",
+            "recipients": "Authorities, insurers.",
+            "retention": "To be decided: years after closing"
+          }
+        },
+        "de": {
+          "title": "Sicherheitsvorfälle und Unfälle",
+          "data": {
+            "purpose": "Bearbeitung und Nachweis von Vorfällen und Unfällen, Meldepflichten.",
+            "data_subjects": "Meldende und betroffene Personen",
+            "data_categories": "Name, Hergang, Verletzungen, Beweise.",
+            "recipients": "Behörden, Versicherungen.",
+            "retention": "Noch festzulegen: Jahre nach Abschluss"
+          }
+        }
+      }
+    }
+  ]
+}

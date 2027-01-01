@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "people",
+  "controls": ["A.5.11", "A.5.16", "A.5.18", "A.6.2", "A.6.5", "A.6.6"],
+  "keywords": {
+    "en": ["onboarding", "offboarding", "account creation", "return of devices", "leaver process"],
+    "de": ["Onboarding", "Offboarding", "Kontoeröffnung", "Rückgabe von Geräten", "Austrittsprozess"]
+  },
+  "data": { "doc_type": "procedure" }
+}

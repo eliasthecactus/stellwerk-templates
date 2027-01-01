@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "continuity",
+  "controls": ["A.5.5", "A.5.6", "A.5.14", "A.5.24", "A.5.26"],
+  "keywords": {
+    "en": ["press", "media", "statement", "holding statement", "social media", "spokesperson", "information of customers"],
+    "de": ["Medien", "Presse", "Medienmitteilung", "Stellungnahme", "soziale Medien", "Mediensprecher", "Kundeninformation"]
+  },
+  "data": { "kind": "crisis", "exercise_frequency": "yearly" }
+}

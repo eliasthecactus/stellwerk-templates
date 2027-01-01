@@ -1,0 +1,298 @@
+{
+  "register": "interested_parties",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "governance",
+  "keywords": {
+    "en": [
+      "stakeholders",
+      "clause 4.2",
+      "needs",
+      "expectations",
+      "requirements"
+    ],
+    "de": [
+      "Stakeholder",
+      "Anspruchsgruppen",
+      "Kapitel 4.2",
+      "Bedürfnisse",
+      "Erwartungen"
+    ]
+  },
+  "texts": {
+    "en": {
+      "title": "Interested parties",
+      "description": "12 parties with an interest in your information security, from customers to authorities, each with what it usually expects and how an ISMS answers it (ISO/IEC 27001, 4.2)."
+    },
+    "de": {
+      "title": "Interessierte Parteien",
+      "description": "12 Parteien mit einem Interesse an Ihrer Informationssicherheit, von Kunden bis Behörden, je mit ihren üblichen Erwartungen und der Antwort des ISMS darauf (ISO/IEC 27001, 4.2)."
+    }
+  },
+  "entries": [
+    {
+      "key": "customers",
+      "data": {
+        "kind": "customer"
+      },
+      "texts": {
+        "en": {
+          "title": "Customers",
+          "data": {
+            "needs": "Their data stays confidential, services are available, and incidents that concern them are reported in time.",
+            "how_addressed": "Contracts, classification, continuity plans, reporting procedure."
+          }
+        },
+        "de": {
+          "title": "Kundinnen und Kunden",
+          "data": {
+            "needs": "Ihre Daten bleiben vertraulich, Dienste sind verfügbar, und Vorfälle, die sie betreffen, werden rechtzeitig gemeldet.",
+            "how_addressed": "Verträge, Klassifizierung, Kontinuitätspläne, Meldeverfahren."
+          }
+        }
+      }
+    },
+    {
+      "key": "employees",
+      "data": {
+        "kind": "employee"
+      },
+      "texts": {
+        "en": {
+          "title": "Employees",
+          "data": {
+            "needs": "Clear rules, tools that work, training, and protection of their own personal data.",
+            "how_addressed": "Policies in plain words, training, data protection policy."
+          }
+        },
+        "de": {
+          "title": "Mitarbeitende",
+          "data": {
+            "needs": "Klare Regeln, funktionierende Arbeitsmittel, Schulung und Schutz der eigenen Personendaten.",
+            "how_addressed": "Verständliche Richtlinien, Schulungen, Datenschutzrichtlinie."
+          }
+        }
+      }
+    },
+    {
+      "key": "management",
+      "data": {
+        "kind": "management"
+      },
+      "texts": {
+        "en": {
+          "title": "Management",
+          "data": {
+            "needs": "Known risks, reliable figures for decisions, and costs in proportion to the benefit.",
+            "how_addressed": "Risk register, management review, objectives."
+          }
+        },
+        "de": {
+          "title": "Geschäftsleitung",
+          "data": {
+            "needs": "Bekannte Risiken, verlässliche Grundlagen für Entscheide und Kosten im Verhältnis zum Nutzen.",
+            "how_addressed": "Risikoregister, Managementbewertung, Ziele."
+          }
+        }
+      }
+    },
+    {
+      "key": "owners",
+      "data": {
+        "kind": "owner"
+      },
+      "texts": {
+        "en": {
+          "title": "Owners and board",
+          "data": {
+            "needs": "The value and reputation of the organisation are protected, and legal duties are met.",
+            "how_addressed": "Yearly report on risks, incidents and audits."
+          }
+        },
+        "de": {
+          "title": "Eigentümerschaft und Verwaltungsrat",
+          "data": {
+            "needs": "Wert und Ruf der Organisation sind geschützt, und gesetzliche Pflichten werden erfüllt.",
+            "how_addressed": "Jährlicher Bericht zu Risiken, Vorfällen und Audits."
+          }
+        }
+      }
+    },
+    {
+      "key": "data-protection-authority",
+      "data": {
+        "kind": "authority"
+      },
+      "texts": {
+        "en": {
+          "title": "Data protection authority",
+          "data": {
+            "needs": "Personal data is processed lawfully, and breaches with a high risk are reported.",
+            "how_addressed": "Register of processing activities, playbook for data breaches."
+          }
+        },
+        "de": {
+          "title": "Datenschutzbehörde",
+          "data": {
+            "needs": "Personendaten werden rechtmässig bearbeitet, und Verletzungen mit hohem Risiko werden gemeldet.",
+            "how_addressed": "Verzeichnis der Bearbeitungstätigkeiten, Playbook für Datenschutzverletzungen."
+          }
+        }
+      }
+    },
+    {
+      "key": "cyber-authority",
+      "data": {
+        "kind": "authority"
+      },
+      "texts": {
+        "en": {
+          "title": "Authority for cyber security",
+          "data": {
+            "needs": "Attacks that must be reported are reported in time, and warnings are acted on.",
+            "how_addressed": "Reporting procedure, contact list, vulnerability management."
+          }
+        },
+        "de": {
+          "title": "Behörde für Cybersicherheit",
+          "data": {
+            "needs": "Meldepflichtige Angriffe werden fristgerecht gemeldet, und Warnungen werden beachtet.",
+            "how_addressed": "Meldeverfahren, Kontaktliste, Schwachstellenmanagement."
+          }
+        }
+      }
+    },
+    {
+      "key": "regulator",
+      "data": {
+        "kind": "regulator"
+      },
+      "texts": {
+        "en": {
+          "title": "Regulator of the sector",
+          "data": {
+            "needs": "The rules of the sector are kept, and this can be shown.",
+            "how_addressed": "Register of obligations, internal audits, evidence."
+          }
+        },
+        "de": {
+          "title": "Aufsicht der Branche",
+          "data": {
+            "needs": "Die Vorgaben der Branche sind eingehalten, und das lässt sich nachweisen.",
+            "how_addressed": "Verzeichnis der Verpflichtungen, interne Audits, Nachweise."
+          }
+        }
+      }
+    },
+    {
+      "key": "suppliers",
+      "data": {
+        "kind": "supplier"
+      },
+      "texts": {
+        "en": {
+          "title": "Suppliers",
+          "data": {
+            "needs": "Clear requirements, named contacts, and access that fits the task.",
+            "how_addressed": "Supplier policy, contracts, yearly review of access."
+          }
+        },
+        "de": {
+          "title": "Lieferanten",
+          "data": {
+            "needs": "Klare Anforderungen, benannte Kontakte und ein Zugriff, der zur Aufgabe passt.",
+            "how_addressed": "Lieferantenrichtlinie, Verträge, jährliche Überprüfung der Zugriffe."
+          }
+        }
+      }
+    },
+    {
+      "key": "partners",
+      "data": {
+        "kind": "partner"
+      },
+      "texts": {
+        "en": {
+          "title": "Partners with connected systems",
+          "data": {
+            "needs": "Connections do not bring attacks into their network, and changes are announced.",
+            "how_addressed": "Network segmentation, change management, emergency contacts."
+          }
+        },
+        "de": {
+          "title": "Partner mit verbundenen Systemen",
+          "data": {
+            "needs": "Verbindungen bringen keine Angriffe in ihr Netz, und Änderungen werden angekündigt.",
+            "how_addressed": "Netzwerksegmentierung, Änderungsmanagement, Notfallkontakte."
+          }
+        }
+      }
+    },
+    {
+      "key": "insurers",
+      "data": {
+        "kind": "insurer"
+      },
+      "texts": {
+        "en": {
+          "title": "Insurers",
+          "data": {
+            "needs": "The agreed protective measures are in place, and damage is reported at once.",
+            "how_addressed": "Evidence of controls, insurance contacts in every playbook."
+          }
+        },
+        "de": {
+          "title": "Versicherungen",
+          "data": {
+            "needs": "Die vereinbarten Schutzmassnahmen sind umgesetzt, und Schäden werden sofort gemeldet.",
+            "how_addressed": "Nachweise der Controls, Kontakt der Versicherung in jedem Playbook."
+          }
+        }
+      }
+    },
+    {
+      "key": "certification-body",
+      "data": {
+        "kind": "other"
+      },
+      "texts": {
+        "en": {
+          "title": "Certification body",
+          "data": {
+            "needs": "The ISMS meets the standard, and corrective actions are effective.",
+            "how_addressed": "Internal audits, management review, corrective actions."
+          }
+        },
+        "de": {
+          "title": "Zertifizierungsstelle",
+          "data": {
+            "needs": "Das ISMS erfüllt die Norm, und Korrekturmassnahmen wirken.",
+            "how_addressed": "Interne Audits, Managementbewertung, Korrekturmassnahmen."
+          }
+        }
+      }
+    },
+    {
+      "key": "public",
+      "data": {
+        "kind": "public"
+      },
+      "texts": {
+        "en": {
+          "title": "The public and media",
+          "data": {
+            "needs": "Honest and timely information when something happens that concerns them.",
+            "how_addressed": "Crisis communication plan."
+          }
+        },
+        "de": {
+          "title": "Öffentlichkeit und Medien",
+          "data": {
+            "needs": "Ehrliche und rechtzeitige Information, wenn etwas geschieht, das sie betrifft.",
+            "how_addressed": "Plan für die Krisenkommunikation."
+          }
+        }
+      }
+    }
+  ]
+}

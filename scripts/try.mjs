@@ -1,4 +1,4 @@
-// Makes a record from every template in a running Stellwerk, in both languages, and deletes it again:
+// Makes a record from every template and every entry of a set in a running Stellwerk, in both languages, and deletes it again:
 //   STELLWERK_URL=https://localhost:8080 STELLWERK_EMAIL=… STELLWERK_PASSWORD=… node scripts/try.mjs
 // Only for an instance that is there to be tried out.
 import path from 'node:path';
@@ -29,8 +29,9 @@ const { res } = await call('POST', '/api/auth/login', { email, password });
 cookie = res.headers.getSetCookie().map((c) => c.split(';')[0]).join('; ');
 
 let failed = 0;
-const { templates } = readTemplates(path.resolve(import.meta.dirname, '..'));
-for (const t of templates)
+const { templates, sets } = readTemplates(path.resolve(import.meta.dirname, '..'));
+const entries = sets.flatMap((s) => s.entries.map((e) => ({ id: `${s.id} ${e.key}`, register: s.register, data: e.data, texts: e.texts })));
+for (const t of [...templates, ...entries])
   for (const l of LANGUAGES) {
     try {
       const { body } = await call('POST', `/api/records/${t.register}`, {
@@ -46,4 +47,4 @@ for (const t of templates)
     }
   }
 if (failed) process.exit(1);
-console.log(`${templates.length} templates in ${LANGUAGES.length} languages are accepted`);
+console.log(`${templates.length} templates and ${entries.length} entries of ${sets.length} sets in ${LANGUAGES.length} languages are accepted`);

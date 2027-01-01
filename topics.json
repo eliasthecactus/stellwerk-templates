@@ -2,8 +2,13 @@
   "incidents": { "en": "Incidents", "de": "Vorfälle" },
   "continuity": { "en": "Continuity and recovery", "de": "Kontinuität und Wiederherstellung" },
   "governance": { "en": "Governance", "de": "Governance" },
+  "risk": { "en": "Risks", "de": "Risiken" },
   "access": { "en": "Access and accounts", "de": "Zugriff und Konten" },
   "operations": { "en": "IT operations", "de": "IT-Betrieb" },
+  "development": { "en": "Projects and development", "de": "Projekte und Entwicklung" },
+  "ot": { "en": "Industrial control systems (OT)", "de": "Steuerungsanlagen (OT)" },
   "suppliers": { "en": "Suppliers", "de": "Lieferanten" },
-  "people": { "en": "People", "de": "Mitarbeitende" }
+  "people": { "en": "People", "de": "Mitarbeitende" },
+  "privacy": { "en": "Data protection", "de": "Datenschutz" },
+  "physical": { "en": "Buildings and rooms", "de": "Gebäude und Räume" }
 }

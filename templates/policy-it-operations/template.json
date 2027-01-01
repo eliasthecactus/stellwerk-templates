@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "operations",
+  "controls": ["A.5.37", "A.8.6", "A.8.13", "A.8.14", "A.8.18", "A.8.19"],
+  "keywords": {
+    "en": ["operating procedures", "runbook", "capacity", "on-call", "maintenance", "utility programs"],
+    "de": ["Betriebshandbuch", "Runbook", "Kapazität", "Pikett", "Wartung", "Dienstprogramme"]
+  },
+  "data": { "doc_type": "procedure" }
+}

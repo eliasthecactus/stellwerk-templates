@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "people",
+  "controls": ["A.5.4", "A.6.1", "A.6.2", "A.6.3", "A.6.4", "A.6.5", "A.6.6"],
+  "keywords": {
+    "en": ["background check", "screening", "references", "disciplinary process", "employment contract"],
+    "de": ["Personensicherheitsprüfung", "Referenzen", "Betreibungsauszug", "Strafregisterauszug", "Disziplinarverfahren", "Arbeitsvertrag"]
+  },
+  "data": { "doc_type": "policy" }
+}

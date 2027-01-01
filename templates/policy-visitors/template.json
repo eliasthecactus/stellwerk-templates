@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "physical",
+  "controls": ["A.5.10", "A.6.6", "A.7.2", "A.7.3", "A.7.6"],
+  "keywords": {
+    "en": ["guest", "reception", "visitor badge", "technician", "cleaning", "delivery", "escort"],
+    "de": ["Gäste", "Empfang", "Besucherausweis", "Servicetechniker", "Reinigung", "Lieferung", "Begleitung"]
+  },
+  "data": { "doc_type": "procedure" }
+}

@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "operations",
+  "controls": ["A.5.9", "A.5.26", "A.8.6", "A.8.16", "A.8.24"],
+  "keywords": {
+    "en": ["TLS", "SSL", "certificate expired", "browser warning", "PKI", "renewal"],
+    "de": ["TLS", "SSL", "Zertifikat abgelaufen", "Browserwarnung", "PKI", "Erneuerung"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "two_years" }
+}

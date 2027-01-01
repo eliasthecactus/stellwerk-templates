@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "operations",
+  "controls": ["A.5.25", "A.5.28", "A.8.15", "A.8.16", "A.8.17"],
+  "keywords": {
+    "en": ["logs", "SIEM", "SOC", "audit trail", "time synchronisation", "NTP", "alert"],
+    "de": ["Logs", "SIEM", "SOC", "Audit-Trail", "Zeitsynchronisation", "NTP", "Alarm", "Protokolle"]
+  },
+  "data": { "doc_type": "standard" }
+}

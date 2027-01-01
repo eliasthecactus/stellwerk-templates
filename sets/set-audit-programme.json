@@ -1,0 +1,252 @@
+{
+  "register": "audit_programme",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "governance",
+  "keywords": {
+    "en": [
+      "internal audit",
+      "clause 9.2",
+      "audit plan",
+      "three years"
+    ],
+    "de": [
+      "internes Audit",
+      "Kapitel 9.2",
+      "Auditplan",
+      "drei Jahre"
+    ]
+  },
+  "texts": {
+    "en": {
+      "title": "Programme for internal audits",
+      "description": "10 areas that together cover the management system and Annex A, each with what to look at and how often. Spread them over three years."
+    },
+    "de": {
+      "title": "Programm für interne Audits",
+      "description": "10 Bereiche, die zusammen das Managementsystem und Anhang A abdecken, je mit Prüfpunkten und Häufigkeit. Verteilen Sie sie auf drei Jahre."
+    }
+  },
+  "entries": [
+    {
+      "key": "management-system",
+      "data": {
+        "type": "internal",
+        "frequency": "yearly",
+        "criteria": "ISO/IEC 27001, 4-10"
+      },
+      "texts": {
+        "en": {
+          "title": "Management system",
+          "data": {
+            "description": "Scope, risks, objectives, document control, management review and corrective actions."
+          }
+        },
+        "de": {
+          "title": "Managementsystem",
+          "data": {
+            "description": "Geltungsbereich, Risiken, Ziele, Dokumentenlenkung, Managementbewertung und Korrekturmassnahmen."
+          }
+        }
+      }
+    },
+    {
+      "key": "access",
+      "data": {
+        "type": "internal",
+        "frequency": "yearly",
+        "criteria": "A.5.15-A.5.18, A.8.2-A.8.5"
+      },
+      "texts": {
+        "en": {
+          "title": "Access and accounts",
+          "data": {
+            "description": "Samples of joiners and leavers, administrators, MFA, service accounts and access reviews."
+          }
+        },
+        "de": {
+          "title": "Zugriff und Konten",
+          "data": {
+            "description": "Stichproben von Ein- und Austritten, Administratoren, MFA, technische Konten und Zugriffsüberprüfungen."
+          }
+        }
+      }
+    },
+    {
+      "key": "operations",
+      "data": {
+        "type": "internal",
+        "frequency": "two_years",
+        "criteria": "A.5.37, A.8.6-A.8.9, A.8.15-A.8.19, A.8.32"
+      },
+      "texts": {
+        "en": {
+          "title": "IT operations",
+          "data": {
+            "description": "Changes, updates, configuration, protection from malware, logs and capacity."
+          }
+        },
+        "de": {
+          "title": "IT-Betrieb",
+          "data": {
+            "description": "Änderungen, Updates, Konfiguration, Schutz vor Schadsoftware, Protokolle und Kapazität."
+          }
+        }
+      }
+    },
+    {
+      "key": "continuity",
+      "data": {
+        "type": "internal",
+        "frequency": "yearly",
+        "criteria": "A.5.29, A.5.30, A.8.13, A.8.14"
+      },
+      "texts": {
+        "en": {
+          "title": "Backup and continuity",
+          "data": {
+            "description": "Restore tests, plans, exercises and whether the recovery times are met."
+          }
+        },
+        "de": {
+          "title": "Backup und Kontinuität",
+          "data": {
+            "description": "Restore-Tests, Pläne, Übungen und ob die Wiederherstellungszeiten eingehalten werden."
+          }
+        }
+      }
+    },
+    {
+      "key": "incidents",
+      "data": {
+        "type": "internal",
+        "frequency": "two_years",
+        "criteria": "A.5.24-A.5.28, A.6.8"
+      },
+      "texts": {
+        "en": {
+          "title": "Incidents and reporting",
+          "data": {
+            "description": "Samples from the report to the lessons learned, evidence and deadlines."
+          }
+        },
+        "de": {
+          "title": "Vorfälle und Meldungen",
+          "data": {
+            "description": "Stichproben von der Meldung bis zu den Erkenntnissen, Beweise und Fristen."
+          }
+        }
+      }
+    },
+    {
+      "key": "suppliers",
+      "data": {
+        "type": "internal",
+        "frequency": "two_years",
+        "criteria": "A.5.19-A.5.23"
+      },
+      "texts": {
+        "en": {
+          "title": "Suppliers and cloud",
+          "data": {
+            "description": "Assessment, contracts, access and exit of critical suppliers."
+          }
+        },
+        "de": {
+          "title": "Lieferanten und Cloud",
+          "data": {
+            "description": "Beurteilung, Verträge, Zugriffe und Ausstieg bei kritischen Lieferanten."
+          }
+        }
+      }
+    },
+    {
+      "key": "people",
+      "data": {
+        "type": "internal",
+        "frequency": "three_years",
+        "criteria": "A.6.1-A.6.7"
+      },
+      "texts": {
+        "en": {
+          "title": "People",
+          "data": {
+            "description": "Checks before hiring, agreements, training, remote work and leaving."
+          }
+        },
+        "de": {
+          "title": "Mitarbeitende",
+          "data": {
+            "description": "Prüfung vor der Anstellung, Vereinbarungen, Schulung, mobiles Arbeiten und Austritt."
+          }
+        }
+      }
+    },
+    {
+      "key": "physical",
+      "data": {
+        "type": "internal",
+        "frequency": "three_years",
+        "criteria": "A.7.1-A.7.14"
+      },
+      "texts": {
+        "en": {
+          "title": "Buildings and rooms",
+          "data": {
+            "description": "A walk through the site: doors, visitors, server room, cabling, disposal and clean desks."
+          }
+        },
+        "de": {
+          "title": "Gebäude und Räume",
+          "data": {
+            "description": "Ein Rundgang am Standort: Türen, Besucher, Serverraum, Verkabelung, Entsorgung und aufgeräumte Arbeitsplätze."
+          }
+        }
+      }
+    },
+    {
+      "key": "development",
+      "data": {
+        "type": "internal",
+        "frequency": "three_years",
+        "criteria": "A.5.8, A.8.25-A.8.34"
+      },
+      "texts": {
+        "en": {
+          "title": "Projects and development",
+          "data": {
+            "description": "Security requirements, environments, reviews, tests and test data."
+          }
+        },
+        "de": {
+          "title": "Projekte und Entwicklung",
+          "data": {
+            "description": "Sicherheitsanforderungen, Umgebungen, Reviews, Tests und Testdaten."
+          }
+        }
+      }
+    },
+    {
+      "key": "privacy",
+      "data": {
+        "type": "internal",
+        "frequency": "two_years",
+        "criteria": "A.5.31, A.5.33, A.5.34, A.8.10-A.8.12"
+      },
+      "texts": {
+        "en": {
+          "title": "Data protection",
+          "data": {
+            "description": "Register of processing activities, requests for information, deletion and processors."
+          }
+        },
+        "de": {
+          "title": "Datenschutz",
+          "data": {
+            "description": "Verzeichnis der Bearbeitungstätigkeiten, Auskunftsbegehren, Löschung und Auftragsbearbeiter."
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "continuity",
+  "controls": ["A.5.24", "A.5.29", "A.5.30", "A.8.14"],
+  "keywords": {
+    "en": ["BCP", "BCM", "emergency operation", "critical processes", "MTPD", "interruption"],
+    "de": ["BCP", "BCM", "Notbetrieb", "kritische Prozesse", "MTPD", "Unterbruch", "Betriebsunterbrechung"]
+  },
+  "data": { "kind": "bcp", "strategy": "manual", "exercise_frequency": "yearly" }
+}

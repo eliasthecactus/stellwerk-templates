@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "continuity",
+  "controls": ["A.5.23", "A.5.29", "A.5.30", "A.8.13", "A.8.14"],
+  "keywords": {
+    "en": ["SaaS outage", "Microsoft 365 down", "Azure", "mail failure", "provider status"],
+    "de": ["SaaS-Ausfall", "Microsoft 365 Störung", "Azure", "Mailausfall", "Anbieterstatus"]
+  },
+  "data": { "kind": "drp", "strategy": "manual", "exercise_frequency": "two_years" }
+}

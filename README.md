@@ -2,6 +2,8 @@
 
 Playbooks, plans and policies to start from, in German and English. [Stellwerk](https://github.com/eliasthecactus/stellwerk) shows them under *Templates*, where you can search them and make a draft from one.
 
+There are also sets of entries for registers: the 47 elementary threats, common weaknesses, interested parties, security objectives, exercises and more. Stellwerk adds the ones you choose to the register (from version 0.41).
+
 **[Browse the templates](https://eliasthecactus.github.io/stellwerk-templates/)**: read, search, copy and print them without Stellwerk.
 
 Every Stellwerk release brings the templates of its day along. Newer ones are fetched only when an administrator asks for them, and nothing you made from a template changes by itself.
@@ -15,6 +17,7 @@ Every Stellwerk release brings the templates of its day along. Newer ones are fe
 templates/<id>/template.json   register, version, topic, controls, keywords, fixed values
 templates/<id>/en.md           the text in English
 templates/<id>/de.md           the text in German
+sets/<id>.json                 many small entries for one register, in both languages
 topics.json                    the topics to filter by
 scripts/                       check, build, sign. Node alone, no packages
 site/                          style and search of the site to browse the templates
@@ -24,7 +27,7 @@ Want to add or improve one? Read [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## How it reaches Stellwerk
 
-A push to `main` runs the checks, puts all templates into one file, signs it with Ed25519 and publishes it on GitHub Pages as `v1/catalogue.json`, next to the site to browse the templates. Stellwerk knows the public key ([public-key.pem](public-key.pem)) and refuses a file whose signature does not fit.
+A push to `main` runs the checks, puts all templates and sets into one file, signs it with Ed25519 and publishes it on GitHub Pages as `v1/catalogue.json`, next to the site to browse the templates. Stellwerk knows the public key ([public-key.pem](public-key.pem)) and refuses a file whose signature does not fit.
 
 An installation without access to the internet can take the same file: download it, then *Templates* → *Load from a file*.
 

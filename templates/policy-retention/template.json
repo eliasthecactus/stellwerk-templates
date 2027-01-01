@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "privacy",
+  "controls": ["A.5.31", "A.5.33", "A.5.34", "A.8.10", "A.8.13"],
+  "keywords": {
+    "en": ["retention period", "archive", "deletion concept", "OR 958f", "10 years", "MWSTG", "records"],
+    "de": ["Aufbewahrungsfrist", "Archiv", "Löschkonzept", "OR 958f", "10 Jahre", "MWSTG", "Geschäftsbücher"]
+  },
+  "data": { "doc_type": "standard" }
+}

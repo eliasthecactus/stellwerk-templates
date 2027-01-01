@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "risk",
+  "controls": ["A.5.1", "A.5.4", "A.5.7", "A.5.8", "A.5.19"],
+  "keywords": {
+    "en": ["risk assessment", "risk treatment", "risk acceptance", "risk appetite", "ISO 27005"],
+    "de": ["Risikobeurteilung", "Risikobehandlung", "Risikoakzeptanz", "Risikoappetit", "ISO 27005", "Risikoanalyse"]
+  },
+  "data": { "doc_type": "policy" }
+}

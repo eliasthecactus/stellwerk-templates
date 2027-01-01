@@ -1,0 +1,1258 @@
+{
+  "register": "threats",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "risk",
+  "keywords": {
+    "en": [
+      "threat catalogue",
+      "BSI",
+      "IT-Grundschutz",
+      "G 0.1",
+      "risk assessment",
+      "hazards"
+    ],
+    "de": [
+      "Bedrohungskatalog",
+      "BSI",
+      "IT-Grundschutz",
+      "G 0.1",
+      "Risikobeurteilung",
+      "Gefährdungen"
+    ]
+  },
+  "texts": {
+    "en": {
+      "title": "Elementary threats",
+      "description": "47 threats from fire to data loss, numbered like the elementary threats of the BSI (G 0.1 to G 0.47), each with the protection goals it endangers and the controls that usually counter it."
+    },
+    "de": {
+      "title": "Elementare Gefährdungen",
+      "description": "47 Bedrohungen von Feuer bis Datenverlust, nummeriert wie die elementaren Gefährdungen des BSI (G 0.1 bis G 0.47), je mit den gefährdeten Schutzzielen und den üblicherweise wirksamen Controls."
+    }
+  },
+  "entries": [
+    {
+      "key": "G 0.1",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.1",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.5, 7.8, 7.11, 8.13, 8.14"
+      },
+      "texts": {
+        "en": {
+          "title": "Fire",
+          "data": {
+            "description": "A fire destroys rooms, devices, media or paper."
+          }
+        },
+        "de": {
+          "title": "Feuer",
+          "data": {
+            "description": "Ein Brand zerstört Räume, Geräte, Datenträger oder Papier."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.2",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.2",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.5, 7.8, 7.11"
+      },
+      "texts": {
+        "en": {
+          "title": "Unsuitable climate",
+          "data": {
+            "description": "Heat, cold or humidity make devices fail or age early."
+          }
+        },
+        "de": {
+          "title": "Ungeeignetes Klima",
+          "data": {
+            "description": "Hitze, Kälte oder Feuchtigkeit lassen Geräte ausfallen oder früh altern."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.3",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.3",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.5, 7.8, 8.13, 8.14"
+      },
+      "texts": {
+        "en": {
+          "title": "Water",
+          "data": {
+            "description": "Water from pipes, rain or flooding reaches devices or archives."
+          }
+        },
+        "de": {
+          "title": "Wasser",
+          "data": {
+            "description": "Wasser aus Leitungen, Regen oder Hochwasser erreicht Geräte oder Archive."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.4",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.4",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.8, 7.13"
+      },
+      "texts": {
+        "en": {
+          "title": "Dirt, dust and corrosion",
+          "data": {
+            "description": "Dirt, dust or corrosion damage hardware over time."
+          }
+        },
+        "de": {
+          "title": "Schmutz, Staub und Korrosion",
+          "data": {
+            "description": "Schmutz, Staub oder Korrosion beschädigen Hardware mit der Zeit."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.5",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.5",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "5.29, 5.30, 7.5, 8.14"
+      },
+      "texts": {
+        "en": {
+          "title": "Natural disaster",
+          "data": {
+            "description": "Earthquake, storm, avalanche or flood hit a site."
+          }
+        },
+        "de": {
+          "title": "Naturkatastrophe",
+          "data": {
+            "description": "Erdbeben, Sturm, Lawine oder Hochwasser treffen einen Standort."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.6",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.6",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "5.29, 5.30, 8.14"
+      },
+      "texts": {
+        "en": {
+          "title": "Disaster nearby",
+          "data": {
+            "description": "An accident near a site, for example at a plant or on a road, blocks access or forces evacuation."
+          }
+        },
+        "de": {
+          "title": "Katastrophe im Umfeld",
+          "data": {
+            "description": "Ein Unglück in der Nähe, etwa in einem Betrieb oder auf einer Strasse, sperrt den Zugang oder erzwingt eine Evakuierung."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.7",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.7",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "5.29, 5.30"
+      },
+      "texts": {
+        "en": {
+          "title": "Large event nearby",
+          "data": {
+            "description": "A demonstration, strike or big event disturbs operations or access."
+          }
+        },
+        "de": {
+          "title": "Grossereignis im Umfeld",
+          "data": {
+            "description": "Eine Kundgebung, ein Streik oder eine Grossveranstaltung stört Betrieb oder Zugang."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.8",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.8",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.11, 5.30"
+      },
+      "texts": {
+        "en": {
+          "title": "Power failure",
+          "data": {
+            "description": "Power is cut or unstable."
+          }
+        },
+        "de": {
+          "title": "Ausfall der Stromversorgung",
+          "data": {
+            "description": "Der Strom fällt aus oder ist instabil."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.9",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.9",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "8.14, 8.20, 5.30"
+      },
+      "texts": {
+        "en": {
+          "title": "Network failure",
+          "data": {
+            "description": "Internet, telephone or internal networks are not available."
+          }
+        },
+        "de": {
+          "title": "Ausfall von Kommunikationsnetzen",
+          "data": {
+            "description": "Internet, Telefonie oder interne Netze sind nicht verfügbar."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.10",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.10",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "7.11, 5.30"
+      },
+      "texts": {
+        "en": {
+          "title": "Failure of utilities",
+          "data": {
+            "description": "Water, heating, cooling or other supplies fail."
+          }
+        },
+        "de": {
+          "title": "Ausfall von Versorgungsnetzen",
+          "data": {
+            "description": "Wasser, Heizung, Kühlung oder andere Versorgungen fallen aus."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.11",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.11",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "5.19, 5.20, 5.22, 5.23, 5.30"
+      },
+      "texts": {
+        "en": {
+          "title": "Failure of a service provider",
+          "data": {
+            "description": "A supplier or cloud service stops delivering."
+          }
+        },
+        "de": {
+          "title": "Ausfall eines Dienstleisters",
+          "data": {
+            "description": "Ein Lieferant oder Cloud-Dienst liefert nicht mehr."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.12",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.12",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.8, 7.12"
+      },
+      "texts": {
+        "en": {
+          "title": "Electromagnetic interference",
+          "data": {
+            "description": "Electromagnetic fields disturb devices or transmissions."
+          }
+        },
+        "de": {
+          "title": "Elektromagnetische Störungen",
+          "data": {
+            "description": "Elektromagnetische Felder stören Geräte oder Übertragungen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.13",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.13",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": false,
+        "affects_a": false,
+        "typical_controls": "7.8, 7.12"
+      },
+      "texts": {
+        "en": {
+          "title": "Interception of emanations",
+          "data": {
+            "description": "Signals that devices give off are captured and read."
+          }
+        },
+        "de": {
+          "title": "Abfangen von Abstrahlung",
+          "data": {
+            "description": "Signale, die Geräte abgeben, werden aufgefangen und ausgewertet."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.14",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.14",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": false,
+        "affects_a": false,
+        "typical_controls": "5.12, 5.15, 8.12, 8.16"
+      },
+      "texts": {
+        "en": {
+          "title": "Espionage",
+          "data": {
+            "description": "Someone gathers information on purpose to gain an advantage."
+          }
+        },
+        "de": {
+          "title": "Spionage",
+          "data": {
+            "description": "Jemand sammelt gezielt Informationen, um sich einen Vorteil zu verschaffen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.15",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.15",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": false,
+        "affects_a": false,
+        "typical_controls": "5.14, 8.20, 8.24"
+      },
+      "texts": {
+        "en": {
+          "title": "Eavesdropping",
+          "data": {
+            "description": "Conversations or data in transit are listened to."
+          }
+        },
+        "de": {
+          "title": "Abhören",
+          "data": {
+            "description": "Gespräche oder übertragene Daten werden mitgehört."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.16",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.16",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "7.1, 7.9, 7.10, 8.1, 8.24"
+      },
+      "texts": {
+        "en": {
+          "title": "Theft of devices, media or documents",
+          "data": {
+            "description": "Devices, media or papers are stolen."
+          }
+        },
+        "de": {
+          "title": "Diebstahl von Geräten, Datenträgern oder Dokumenten",
+          "data": {
+            "description": "Geräte, Datenträger oder Unterlagen werden gestohlen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.17",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.17",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "7.9, 7.10, 8.1, 8.24"
+      },
+      "texts": {
+        "en": {
+          "title": "Loss of devices, media or documents",
+          "data": {
+            "description": "Devices, media or papers are lost or left behind."
+          }
+        },
+        "de": {
+          "title": "Verlust von Geräten, Datenträgern oder Dokumenten",
+          "data": {
+            "description": "Geräte, Datenträger oder Unterlagen gehen verloren oder werden liegen gelassen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.18",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.18",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.1, 5.8, 8.27, 8.32"
+      },
+      "texts": {
+        "en": {
+          "title": "Poor planning or missing adjustment",
+          "data": {
+            "description": "Processes or systems are planned badly or not adapted to change."
+          }
+        },
+        "de": {
+          "title": "Fehlplanung oder fehlende Anpassung",
+          "data": {
+            "description": "Abläufe oder Systeme sind schlecht geplant oder nicht an Veränderungen angepasst."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.19",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.19",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": false,
+        "affects_a": false,
+        "typical_controls": "5.12, 5.13, 5.14, 8.11, 8.12"
+      },
+      "texts": {
+        "en": {
+          "title": "Disclosure of information",
+          "data": {
+            "description": "Information worth protecting reaches people who should not have it."
+          }
+        },
+        "de": {
+          "title": "Offenlegung schützenswerter Informationen",
+          "data": {
+            "description": "Schützenswerte Informationen gelangen an Personen, die sie nicht haben sollten."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.20",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.20",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.19, 5.21, 8.19"
+      },
+      "texts": {
+        "en": {
+          "title": "Information or products from unreliable sources",
+          "data": {
+            "description": "Data, software or hardware come from a source that cannot be trusted."
+          }
+        },
+        "de": {
+          "title": "Informationen oder Produkte aus unzuverlässiger Quelle",
+          "data": {
+            "description": "Daten, Software oder Hardware stammen aus einer nicht vertrauenswürdigen Quelle."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.21",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.21",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.9, 8.19, 8.32, 7.4"
+      },
+      "texts": {
+        "en": {
+          "title": "Tampering with hardware or software",
+          "data": {
+            "description": "Hardware or software is changed without authorisation."
+          }
+        },
+        "de": {
+          "title": "Manipulation von Hard- oder Software",
+          "data": {
+            "description": "Hardware oder Software wird unbefugt verändert."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.22",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.22",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": false,
+        "typical_controls": "5.15, 8.3, 8.15, 8.24"
+      },
+      "texts": {
+        "en": {
+          "title": "Tampering with information",
+          "data": {
+            "description": "Data are changed or falsified."
+          }
+        },
+        "de": {
+          "title": "Manipulation von Informationen",
+          "data": {
+            "description": "Daten werden verändert oder verfälscht."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.23",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.23",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.2, 8.5, 8.8, 8.16, 8.20, 8.22"
+      },
+      "texts": {
+        "en": {
+          "title": "Intrusion into IT systems",
+          "data": {
+            "description": "An attacker gains access to systems or networks."
+          }
+        },
+        "de": {
+          "title": "Eindringen in IT-Systeme",
+          "data": {
+            "description": "Ein Angreifer verschafft sich Zugang zu Systemen oder Netzen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.24",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.24",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.8, 8.13"
+      },
+      "texts": {
+        "en": {
+          "title": "Destruction of devices or media",
+          "data": {
+            "description": "Devices or media are destroyed by accident or on purpose."
+          }
+        },
+        "de": {
+          "title": "Zerstörung von Geräten oder Datenträgern",
+          "data": {
+            "description": "Geräte oder Datenträger werden versehentlich oder absichtlich zerstört."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.25",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.25",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "7.13, 8.13, 8.14, 5.30"
+      },
+      "texts": {
+        "en": {
+          "title": "Failure of devices or systems",
+          "data": {
+            "description": "Devices or systems stop working."
+          }
+        },
+        "de": {
+          "title": "Ausfall von Geräten oder Systemen",
+          "data": {
+            "description": "Geräte oder Systeme funktionieren nicht mehr."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.26",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.26",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.13, 8.6, 8.16"
+      },
+      "texts": {
+        "en": {
+          "title": "Malfunction of devices or systems",
+          "data": {
+            "description": "Devices or systems work, but not correctly."
+          }
+        },
+        "de": {
+          "title": "Fehlfunktion von Geräten oder Systemen",
+          "data": {
+            "description": "Geräte oder Systeme arbeiten, aber nicht korrekt."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.27",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.27",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "8.6, 5.37"
+      },
+      "texts": {
+        "en": {
+          "title": "Lack of resources",
+          "data": {
+            "description": "Capacity, budget, people or storage are not enough."
+          }
+        },
+        "de": {
+          "title": "Mangel an Ressourcen",
+          "data": {
+            "description": "Kapazität, Budget, Personal oder Speicher reichen nicht aus."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.28",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.28",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.8, 8.25, 8.28, 8.29"
+      },
+      "texts": {
+        "en": {
+          "title": "Software flaws",
+          "data": {
+            "description": "Bugs or vulnerabilities in software are exploited or cause errors."
+          }
+        },
+        "de": {
+          "title": "Software-Schwachstellen oder -Fehler",
+          "data": {
+            "description": "Fehler oder Schwachstellen in Software werden ausgenutzt oder verursachen Störungen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.29",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.29",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.31, 5.34, 5.36"
+      },
+      "texts": {
+        "en": {
+          "title": "Breach of laws or rules",
+          "data": {
+            "description": "Laws, contracts or internal rules are not followed."
+          }
+        },
+        "de": {
+          "title": "Verstoss gegen Gesetze oder Regelungen",
+          "data": {
+            "description": "Gesetze, Verträge oder interne Vorgaben werden nicht eingehalten."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.30",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.30",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.15, 5.18, 8.2, 8.5"
+      },
+      "texts": {
+        "en": {
+          "title": "Unauthorised use or administration",
+          "data": {
+            "description": "Devices or systems are used or administered by people who may not."
+          }
+        },
+        "de": {
+          "title": "Unberechtigte Nutzung oder Administration",
+          "data": {
+            "description": "Geräte oder Systeme werden von Personen genutzt oder verwaltet, die dies nicht dürfen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.31",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.31",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.37, 6.3, 8.9"
+      },
+      "texts": {
+        "en": {
+          "title": "Wrong use or administration",
+          "data": {
+            "description": "Devices or systems are used or administered wrongly."
+          }
+        },
+        "de": {
+          "title": "Fehlerhafte Nutzung oder Administration",
+          "data": {
+            "description": "Geräte oder Systeme werden falsch bedient oder verwaltet."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.32",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.32",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.3, 5.15, 5.18, 8.2, 8.15"
+      },
+      "texts": {
+        "en": {
+          "title": "Misuse of permissions",
+          "data": {
+            "description": "Someone uses rights they have for purposes they are not meant for."
+          }
+        },
+        "de": {
+          "title": "Missbrauch von Berechtigungen",
+          "data": {
+            "description": "Jemand nutzt vorhandene Rechte für Zwecke, für die sie nicht gedacht sind."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.33",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.33",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "5.2, 5.37, 6.5"
+      },
+      "texts": {
+        "en": {
+          "title": "Absence of staff",
+          "data": {
+            "description": "Key people are absent or leave."
+          }
+        },
+        "de": {
+          "title": "Ausfall von Personal",
+          "data": {
+            "description": "Schlüsselpersonen fallen aus oder gehen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.34",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.34",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.1, 7.2, 7.4, 5.29"
+      },
+      "texts": {
+        "en": {
+          "title": "Attack",
+          "data": {
+            "description": "A violent attack targets people, buildings or systems."
+          }
+        },
+        "de": {
+          "title": "Anschlag",
+          "data": {
+            "description": "Ein gewaltsamer Angriff richtet sich gegen Personen, Gebäude oder Systeme."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.35",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.35",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.3, 6.1, 6.4"
+      },
+      "texts": {
+        "en": {
+          "title": "Coercion, blackmail or corruption",
+          "data": {
+            "description": "People are forced, blackmailed or bribed to act against the organisation."
+          }
+        },
+        "de": {
+          "title": "Nötigung, Erpressung oder Korruption",
+          "data": {
+            "description": "Personen werden genötigt, erpresst oder bestochen, gegen die Organisation zu handeln."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.36",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.36",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": false,
+        "typical_controls": "5.16, 5.17, 8.5"
+      },
+      "texts": {
+        "en": {
+          "title": "Identity theft",
+          "data": {
+            "description": "Someone uses the identity of another person or system."
+          }
+        },
+        "de": {
+          "title": "Identitätsdiebstahl",
+          "data": {
+            "description": "Jemand verwendet die Identität einer anderen Person oder eines Systems."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.37",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.37",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": false,
+        "typical_controls": "8.15, 8.17"
+      },
+      "texts": {
+        "en": {
+          "title": "Repudiation",
+          "data": {
+            "description": "Someone denies having done something, and it cannot be proven."
+          }
+        },
+        "de": {
+          "title": "Abstreiten von Handlungen",
+          "data": {
+            "description": "Jemand bestreitet eine Handlung, und sie lässt sich nicht nachweisen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.38",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.38",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": false,
+        "affects_a": false,
+        "typical_controls": "5.34, 8.11, 5.12"
+      },
+      "texts": {
+        "en": {
+          "title": "Misuse of personal data",
+          "data": {
+            "description": "Personal data are used beyond their purpose."
+          }
+        },
+        "de": {
+          "title": "Missbrauch personenbezogener Daten",
+          "data": {
+            "description": "Personendaten werden über ihren Zweck hinaus verwendet."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.39",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.39",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.7, 8.8, 8.13, 6.3"
+      },
+      "texts": {
+        "en": {
+          "title": "Malware",
+          "data": {
+            "description": "Malicious software infects systems, for example ransomware."
+          }
+        },
+        "de": {
+          "title": "Schadsoftware",
+          "data": {
+            "description": "Schadsoftware befällt Systeme, zum Beispiel Ransomware."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.40",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.40",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "8.6, 8.20, 8.22, 8.14"
+      },
+      "texts": {
+        "en": {
+          "title": "Denial of service",
+          "data": {
+            "description": "A service is overloaded on purpose and becomes unavailable."
+          }
+        },
+        "de": {
+          "title": "Dienstverhinderung (Denial of Service)",
+          "data": {
+            "description": "Ein Dienst wird gezielt überlastet und ist nicht mehr verfügbar."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.41",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.41",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.1, 7.4, 8.15, 8.16"
+      },
+      "texts": {
+        "en": {
+          "title": "Sabotage",
+          "data": {
+            "description": "Someone disrupts or damages operations on purpose."
+          }
+        },
+        "de": {
+          "title": "Sabotage",
+          "data": {
+            "description": "Jemand stört oder schädigt den Betrieb absichtlich."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.42",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.42",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": false,
+        "typical_controls": "6.3, 5.17, 8.23"
+      },
+      "texts": {
+        "en": {
+          "title": "Social engineering",
+          "data": {
+            "description": "People are manipulated into giving information or access."
+          }
+        },
+        "de": {
+          "title": "Social Engineering",
+          "data": {
+            "description": "Personen werden manipuliert, Informationen oder Zugang preiszugeben."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.43",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.43",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": false,
+        "typical_controls": "8.20, 8.24, 8.26"
+      },
+      "texts": {
+        "en": {
+          "title": "Replay or injection of messages",
+          "data": {
+            "description": "Messages are recorded and sent again, or forged ones are injected."
+          }
+        },
+        "de": {
+          "title": "Einspielen von Nachrichten",
+          "data": {
+            "description": "Nachrichten werden aufgezeichnet und erneut gesendet oder gefälschte eingeschleust."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.44",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.44",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.1, 7.2, 7.3, 7.4"
+      },
+      "texts": {
+        "en": {
+          "title": "Unauthorised entry to premises",
+          "data": {
+            "description": "People get into buildings or rooms they may not enter."
+          }
+        },
+        "de": {
+          "title": "Unbefugter Zutritt zu Räumlichkeiten",
+          "data": {
+            "description": "Personen gelangen in Gebäude oder Räume, die sie nicht betreten dürfen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.45",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.45",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "8.13, 8.10, 5.33"
+      },
+      "texts": {
+        "en": {
+          "title": "Data loss",
+          "data": {
+            "description": "Data are gone and cannot be restored."
+          }
+        },
+        "de": {
+          "title": "Datenverlust",
+          "data": {
+            "description": "Daten sind weg und lassen sich nicht wiederherstellen."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.46",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.46",
+        "source": "bsi",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": false,
+        "typical_controls": "8.13, 8.15, 8.24, 5.33"
+      },
+      "texts": {
+        "en": {
+          "title": "Loss of integrity",
+          "data": {
+            "description": "Information can no longer be relied on to be complete and correct."
+          }
+        },
+        "de": {
+          "title": "Verlust der Integrität",
+          "data": {
+            "description": "Man kann sich nicht mehr darauf verlassen, dass Informationen vollständig und korrekt sind."
+          }
+        }
+      }
+    },
+    {
+      "key": "G 0.47",
+      "data": {
+        "kind": "threat",
+        "code": "G 0.47",
+        "source": "bsi",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.7, 5.23, 8.20, 8.22"
+      },
+      "texts": {
+        "en": {
+          "title": "Harmful side effects of attacks",
+          "data": {
+            "description": "An attack on others harms the organisation too, for example through shared infrastructure."
+          }
+        },
+        "de": {
+          "title": "Schädliche Nebenwirkungen von Angriffen",
+          "data": {
+            "description": "Ein Angriff auf andere schadet auch der Organisation, etwa über gemeinsame Infrastruktur."
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "governance",
+  "controls": ["A.5.9", "A.5.10", "A.5.11", "A.5.12", "A.7.9", "A.7.10", "A.7.14"],
+  "keywords": {
+    "en": ["inventory", "CMDB", "hardware", "software list", "owner", "return of equipment"],
+    "de": ["Inventar", "CMDB", "Hardware", "Softwareliste", "Verantwortliche", "Rückgabe", "Asset Management"]
+  },
+  "data": { "doc_type": "policy" }
+}

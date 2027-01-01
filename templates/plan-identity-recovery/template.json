@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "access",
+  "controls": ["A.5.16", "A.5.17", "A.5.18", "A.5.30", "A.8.2", "A.8.5", "A.8.13"],
+  "keywords": {
+    "en": ["Active Directory", "Entra ID", "domain controller", "forest recovery", "krbtgt", "break glass"],
+    "de": ["Active Directory", "Entra ID", "Domain Controller", "Forest Recovery", "krbtgt", "Notfallkonto", "Verzeichnisdienst"]
+  },
+  "data": { "kind": "drp", "strategy": "restore", "exercise_frequency": "yearly" }
+}

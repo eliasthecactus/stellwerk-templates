@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.23", "A.5.24", "A.5.26", "A.5.28", "A.8.2", "A.8.9", "A.8.15", "A.8.16"],
+  "keywords": {
+    "en": ["cloud", "tenant", "Microsoft 365", "Entra ID", "Azure", "AWS", "admin consent", "crypto mining"],
+    "de": ["Cloud", "Mandant", "Microsoft 365", "Entra ID", "Azure", "AWS", "App-Zustimmung", "Krypto-Mining"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "yearly" }
+}

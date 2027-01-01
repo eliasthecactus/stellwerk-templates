@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.17", "A.5.24", "A.5.26", "A.8.4", "A.8.15", "A.8.24", "A.8.28"],
+  "keywords": {
+    "en": ["secret", "API key", "token", "private key", "GitHub", "credentials in code"],
+    "de": ["Secret", "API-Schlüssel", "Token", "privater Schlüssel", "GitHub", "Zugangsdaten im Code"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "yearly" }
+}
