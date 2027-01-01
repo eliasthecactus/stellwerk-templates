@@ -1,11 +1,12 @@
 name: Publish
 
-# Signs the catalogue and puts it on GitHub Pages, where Stellwerk fetches it when an administrator asks for it.
+# Signs the catalogue and puts it on GitHub Pages, where Stellwerk fetches it when an administrator asks for it, and
+# next to it the site to browse the templates.
 # One-time setup, see README.md. Until the first run, started by hand, there is no site and a push publishes nothing.
 on:
   push:
     branches: [main]
-    paths: ['templates/**', 'topics.json', 'scripts/**', 'public-key.pem', '.github/workflows/publish.yml']
+    paths: ['templates/**', 'topics.json', 'scripts/**', 'site/**', 'public-key.pem', '.github/workflows/publish.yml']
   workflow_dispatch:
 
 permissions:
@@ -43,7 +44,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}v1/catalogue.json
+      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

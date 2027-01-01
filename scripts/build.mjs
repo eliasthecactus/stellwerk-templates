@@ -1,9 +1,10 @@
-// Writes dist/templates.json (the catalogue as it is) and, with the signing key in TEMPLATES_SIGNING_KEY,
-// dist/v1/catalogue.json (sealed, what Stellwerk reads).
+// Writes dist/templates.json (the catalogue as it is), the site to browse and, with the signing key in
+// TEMPLATES_SIGNING_KEY, dist/v1/catalogue.json (sealed, what Stellwerk reads).
 import fs from 'node:fs';
 import path from 'node:path';
 import { FORMAT, readTemplates } from './templates.mjs';
 import { isSealedBy, seal } from './seal.mjs';
+import { buildSite } from './site.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const { topics, templates, problems } = readTemplates(root);
@@ -17,6 +18,7 @@ const dist = path.join(root, 'dist');
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(path.join(dist, 'v1'), { recursive: true });
 fs.writeFileSync(path.join(dist, 'templates.json'), JSON.stringify(catalogue, null, 2) + '\n');
+buildSite(dist, catalogue);
 console.log(`${templates.length} templates of ${published}`);
 
 const key = process.env.TEMPLATES_SIGNING_KEY;
