@@ -26,6 +26,11 @@ Thank you. A good template is short, says who does what, and can be used at thre
 
 3. Write `en.md` and `de.md`: the title after `#`, a description for the library, then each field after `## <field>`.
 4. Run `npm run check` and `npm test`.
+5. To see the page your template gets, build the site and open `http://localhost:8000`:
+
+   ```bash
+   npm run build && python3 -m http.server -d dist
+   ```
 
 ## Changing one
 
