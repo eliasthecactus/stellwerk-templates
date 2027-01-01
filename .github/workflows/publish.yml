@@ -1,0 +1,49 @@
+name: Publish
+
+# Signs the catalogue and puts it on GitHub Pages, where Stellwerk fetches it when an administrator asks for it.
+# One-time setup, see README.md. Until the first run, started by hand, there is no site and a push publishes nothing.
+on:
+  push:
+    branches: [main]
+    paths: ['templates/**', 'topics.json', 'scripts/**', 'public-key.pem', '.github/workflows/publish.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  build:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.repository.has_pages }}
+    runs-on: ubuntu-latest
+    # The secret belongs to this environment, which only the branch main may use.
+    environment: signing
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 26
+      - run: npm test
+      - name: Build and sign
+        env:
+          TEMPLATES_SIGNING_KEY: ${{ secrets.TEMPLATES_SIGNING_KEY }}
+        run: npm run build -- --signed
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}v1/catalogue.json
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

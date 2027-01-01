@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.24", "A.5.26", "A.6.7", "A.6.8", "A.7.9", "A.8.1"],
+  "keywords": {
+    "en": ["stolen laptop", "lost phone", "theft", "smartphone", "tablet", "USB stick", "badge", "key"],
+    "de": ["gestohlener Laptop", "verlorenes Handy", "Diebstahl", "Smartphone", "Tablet", "USB-Stick", "Badge", "Schlüssel"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "two_years" }
+}

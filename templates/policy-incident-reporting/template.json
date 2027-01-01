@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.5", "A.5.24", "A.5.25", "A.5.26", "A.5.27", "A.5.28", "A.6.8"],
+  "keywords": {
+    "en": ["report", "incident management", "severity", "lessons learned", "authorities", "duty to report"],
+    "de": ["Meldung", "Incident Management", "Schweregrad", "Erkenntnisse", "Behörden", "Meldepflicht"]
+  },
+  "data": { "doc_type": "policy" }
+}

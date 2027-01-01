@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "people",
+  "controls": ["A.5.10", "A.5.14", "A.6.2", "A.6.7", "A.7.7", "A.8.1"],
+  "keywords": {
+    "en": ["employees", "internet", "mail", "home office", "AI", "clean desk", "private use"],
+    "de": ["Mitarbeitende", "Internet", "Mail", "Homeoffice", "KI", "Clean Desk", "private Nutzung"]
+  },
+  "data": { "doc_type": "policy" }
+}

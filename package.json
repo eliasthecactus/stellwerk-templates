@@ -1,0 +1,14 @@
+{
+  "name": "stellwerk-templates",
+  "private": true,
+  "description": "Playbooks, plans and policies to start from in Stellwerk",
+  "license": "CC0-1.0",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node scripts/check.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "key": "node scripts/key.mjs"
+  }
+}

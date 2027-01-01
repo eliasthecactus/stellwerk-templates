@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "continuity",
+  "controls": ["A.5.29", "A.5.30", "A.8.13", "A.8.14"],
+  "keywords": {
+    "en": ["restore", "recovery", "data loss", "RTO", "RPO", "server failure", "disaster recovery"],
+    "de": ["Wiederherstellung", "Rücksicherung", "Datenverlust", "RTO", "RPO", "Serverausfall", "Notfallwiederherstellung"]
+  },
+  "data": { "kind": "backup", "strategy": "restore", "exercise_frequency": "half_yearly" }
+}

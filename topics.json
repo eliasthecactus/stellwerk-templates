@@ -1,0 +1,9 @@
+{
+  "incidents": { "en": "Incidents", "de": "Vorfälle" },
+  "continuity": { "en": "Continuity and recovery", "de": "Kontinuität und Wiederherstellung" },
+  "governance": { "en": "Governance", "de": "Governance" },
+  "access": { "en": "Access and accounts", "de": "Zugriff und Konten" },
+  "operations": { "en": "IT operations", "de": "IT-Betrieb" },
+  "suppliers": { "en": "Suppliers", "de": "Lieferanten" },
+  "people": { "en": "People", "de": "Mitarbeitende" }
+}

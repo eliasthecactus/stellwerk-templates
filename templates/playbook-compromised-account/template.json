@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.17", "A.5.24", "A.5.25", "A.5.26", "A.5.28", "A.8.5"],
+  "keywords": {
+    "en": ["leaked password", "hacked account", "account takeover", "stolen credentials", "MFA", "sign-in"],
+    "de": ["geleaktes Passwort", "gehacktes Konto", "Kontoübernahme", "gestohlene Zugangsdaten", "MFA", "Anmeldung"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "yearly" }
+}

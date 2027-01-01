@@ -1,0 +1,52 @@
+name: Check
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 26
+      - run: npm test
+      - run: npm run check
+      # A text that changed needs a new version, or nobody who uses the template hears of the change.
+      - name: Compare with main
+        if: ${{ github.event_name == 'pull_request' }}
+        run: |
+          git worktree add "$RUNNER_TEMP/main" "origin/$GITHUB_BASE_REF"
+          npm run check -- "$RUNNER_TEMP/main"
+
+  stellwerk:
+    name: Try every template in Stellwerk
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: 26
+      - name: Start Stellwerk, make a record from each template
+        env:
+          STELLWERK_URL: https://localhost:8080
+          STELLWERK_EMAIL: admin@example.com
+          # The certificate is one the container made for itself.
+          NODE_TLS_REJECT_UNAUTHORIZED: '0'
+        run: |
+          export STELLWERK_PASSWORD="$(openssl rand -hex 16)"
+          docker run -d --name stellwerk -p 8080:8080 -e BASE_URL=https://localhost:8080 \
+            -e ADMIN_EMAIL="$STELLWERK_EMAIL" -e ADMIN_PASSWORD="$STELLWERK_PASSWORD" ghcr.io/eliasthecactus/stellwerk:latest
+          curl -ksS --retry 30 --retry-delay 2 --retry-all-errors --fail -o /dev/null https://localhost:8080/readyz
+          node scripts/try.mjs
+      - name: Log of the container
+        if: ${{ failure() }}
+        run: docker logs stellwerk

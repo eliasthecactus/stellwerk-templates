@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "operations",
+  "controls": ["A.5.33", "A.8.13", "A.8.14", "A.8.24"],
+  "keywords": {
+    "en": ["backup", "restore test", "3-2-1", "offline copy", "retention", "RPO"],
+    "de": ["Backup", "Datensicherung", "Restore-Test", "3-2-1", "Offline-Kopie", "Aufbewahrung", "RPO"]
+  },
+  "data": { "doc_type": "policy" }
+}

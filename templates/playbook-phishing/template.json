@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.24", "A.5.25", "A.5.26", "A.6.3", "A.6.8", "A.8.7"],
+  "keywords": {
+    "en": ["suspicious mail", "fraud", "CEO fraud", "invoice fraud", "link", "attachment", "spam"],
+    "de": ["verdächtige Mail", "Betrug", "CEO-Betrug", "Rechnungsbetrug", "Link", "Anhang", "Spam"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "yearly" }
+}

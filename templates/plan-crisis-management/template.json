@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "continuity",
+  "controls": ["A.5.5", "A.5.24", "A.5.26", "A.5.29"],
+  "keywords": {
+    "en": ["crisis team", "emergency", "alarm", "communication", "media", "management"],
+    "de": ["Krisenstab", "Notfall", "Alarmierung", "Kommunikation", "Medien", "Geschäftsleitung"]
+  },
+  "data": { "kind": "crisis", "exercise_frequency": "yearly" }
+}

@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.24", "A.5.25", "A.5.26", "A.5.28", "A.5.29", "A.8.7", "A.8.13"],
+  "keywords": {
+    "en": ["encryption", "encrypted files", "ransom", "extortion", "malware", "blackmail"],
+    "de": ["Verschlüsselung", "verschlüsselte Dateien", "Lösegeld", "Erpressung", "Schadsoftware", "Trojaner"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "yearly" }
+}

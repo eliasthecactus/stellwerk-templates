@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.5", "A.5.24", "A.5.25", "A.5.26", "A.5.28", "A.5.31", "A.5.34"],
+  "keywords": {
+    "en": ["personal data", "GDPR", "data leak", "FDPIC", "wrong recipient", "notification", "72 hours"],
+    "de": ["Personendaten", "DSG", "DSGVO", "Datenleck", "EDÖB", "falscher Empfänger", "Meldepflicht", "72 Stunden"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "yearly" }
+}
