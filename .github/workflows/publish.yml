@@ -6,7 +6,7 @@ name: Publish
 on:
   push:
     branches: [main]
-    paths: ['templates/**', 'topics.json', 'scripts/**', 'site/**', 'public-key.pem', '.github/workflows/publish.yml']
+    paths: ['templates/**', 'sets/**', 'topics.json', 'scripts/**', 'site/**', 'public-key.pem', '.github/workflows/publish.yml']
   workflow_dispatch:
 
 permissions:

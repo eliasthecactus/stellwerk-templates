@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "continuity",
+  "controls": ["A.5.29", "A.5.30", "A.7.5", "A.8.14"],
+  "keywords": {
+    "en": ["fire", "flood", "water damage", "alternative workplace", "evacuation site", "relocation"],
+    "de": ["Brand", "Hochwasser", "Wasserschaden", "Ersatzarbeitsplatz", "Ausweichstandort", "Umzug"]
+  },
+  "data": { "kind": "bcp", "strategy": "warm", "exercise_frequency": "two_years" }
+}

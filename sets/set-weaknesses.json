@@ -1,0 +1,710 @@
+{
+  "register": "threats",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "risk",
+  "keywords": {
+    "en": [
+      "vulnerabilities",
+      "gaps",
+      "risk assessment",
+      "W 1",
+      "causes"
+    ],
+    "de": [
+      "Schwachstellen",
+      "Lücken",
+      "Risikobeurteilung",
+      "W 1",
+      "Ursachen"
+    ]
+  },
+  "texts": {
+    "en": {
+      "title": "Common weaknesses",
+      "description": "26 weaknesses that turn a threat into a risk, from missing patches to accounts of people who left, each with the controls that usually close it."
+    },
+    "de": {
+      "title": "Häufige Schwachstellen",
+      "description": "26 Schwachstellen, die aus einer Bedrohung ein Risiko machen, von fehlenden Updates bis zu Konten ausgetretener Personen, je mit den Controls, die sie üblicherweise schliessen."
+    }
+  },
+  "entries": [
+    {
+      "key": "W 1",
+      "data": {
+        "kind": "weakness",
+        "code": "W 1",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.8, 8.19"
+      },
+      "texts": {
+        "en": {
+          "title": "Missing or late patches",
+          "data": {
+            "description": "Known vulnerabilities stay open because updates are not installed in time."
+          }
+        },
+        "de": {
+          "title": "Fehlende oder späte Updates",
+          "data": {
+            "description": "Bekannte Schwachstellen bleiben offen, weil Updates nicht rechtzeitig installiert werden."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 2",
+      "data": {
+        "kind": "weakness",
+        "code": "W 2",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": false,
+        "typical_controls": "5.17, 8.5"
+      },
+      "texts": {
+        "en": {
+          "title": "Weak authentication",
+          "data": {
+            "description": "Passwords alone, shared accounts or no multi-factor authentication."
+          }
+        },
+        "de": {
+          "title": "Schwache Authentisierung",
+          "data": {
+            "description": "Nur Passwörter, geteilte Konten oder keine Mehrfaktor-Authentisierung."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 3",
+      "data": {
+        "kind": "weakness",
+        "code": "W 3",
+        "source": "own",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.13, 5.30"
+      },
+      "texts": {
+        "en": {
+          "title": "Missing or untested backup",
+          "data": {
+            "description": "There is no backup, no offline copy, or restoring was never tried."
+          }
+        },
+        "de": {
+          "title": "Fehlende oder ungeprüfte Datensicherung",
+          "data": {
+            "description": "Es gibt keine Datensicherung, keine Offline-Kopie, oder die Wiederherstellung wurde nie geprüft."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 4",
+      "data": {
+        "kind": "weakness",
+        "code": "W 4",
+        "source": "own",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "8.14, 5.30"
+      },
+      "texts": {
+        "en": {
+          "title": "Single point of failure",
+          "data": {
+            "description": "One device, line, supplier or person has no replacement."
+          }
+        },
+        "de": {
+          "title": "Einzelne Fehlerquelle",
+          "data": {
+            "description": "Ein Gerät, eine Leitung, ein Lieferant oder eine Person hat keinen Ersatz."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 5",
+      "data": {
+        "kind": "weakness",
+        "code": "W 5",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "6.3, 5.10"
+      },
+      "texts": {
+        "en": {
+          "title": "Lack of awareness",
+          "data": {
+            "description": "People do not know the risks or the rules."
+          }
+        },
+        "de": {
+          "title": "Fehlendes Sicherheitsbewusstsein",
+          "data": {
+            "description": "Mitarbeitende kennen die Risiken oder Regeln nicht."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 6",
+      "data": {
+        "kind": "weakness",
+        "code": "W 6",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.9, 8.2, 8.20"
+      },
+      "texts": {
+        "en": {
+          "title": "Insecure configuration",
+          "data": {
+            "description": "Defaults, open services or broad rights remain in place."
+          }
+        },
+        "de": {
+          "title": "Unsichere Konfiguration",
+          "data": {
+            "description": "Standardeinstellungen, offene Dienste oder weitreichende Rechte bleiben bestehen."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 7",
+      "data": {
+        "kind": "weakness",
+        "code": "W 7",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.15, 8.16"
+      },
+      "texts": {
+        "en": {
+          "title": "Missing logging and monitoring",
+          "data": {
+            "description": "Attacks and errors go unnoticed because nothing is logged or watched."
+          }
+        },
+        "de": {
+          "title": "Fehlende Protokollierung und Überwachung",
+          "data": {
+            "description": "Angriffe und Fehler bleiben unbemerkt, weil nichts protokolliert oder überwacht wird."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 8",
+      "data": {
+        "kind": "weakness",
+        "code": "W 8",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.20, 8.22"
+      },
+      "texts": {
+        "en": {
+          "title": "Flat network",
+          "data": {
+            "description": "The network is not segmented, so one compromised device reaches all others."
+          }
+        },
+        "de": {
+          "title": "Flaches Netzwerk",
+          "data": {
+            "description": "Das Netz ist nicht segmentiert, ein kompromittiertes Gerät erreicht alle anderen."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 9",
+      "data": {
+        "kind": "weakness",
+        "code": "W 9",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.15, 5.18, 8.2, 8.3"
+      },
+      "texts": {
+        "en": {
+          "title": "Excessive permissions",
+          "data": {
+            "description": "People and services may do more than their task needs, often because old rights were never withdrawn."
+          }
+        },
+        "de": {
+          "title": "Zu weitreichende Berechtigungen",
+          "data": {
+            "description": "Personen und Dienste dürfen mehr, als ihre Aufgabe erfordert, oft weil alte Rechte nie entzogen wurden."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 10",
+      "data": {
+        "kind": "weakness",
+        "code": "W 10",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.16, 5.18, 6.5"
+      },
+      "texts": {
+        "en": {
+          "title": "Accounts of people who left",
+          "data": {
+            "description": "Accounts stay active after somebody left or changed their function."
+          }
+        },
+        "de": {
+          "title": "Konten ausgetretener Personen",
+          "data": {
+            "description": "Konten bleiben aktiv, nachdem jemand ausgetreten ist oder die Funktion gewechselt hat."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 11",
+      "data": {
+        "kind": "weakness",
+        "code": "W 11",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.8, 5.9, 8.22"
+      },
+      "texts": {
+        "en": {
+          "title": "Systems without vendor support",
+          "data": {
+            "description": "Operating systems, devices or applications no longer get security updates."
+          }
+        },
+        "de": {
+          "title": "Systeme ohne Herstellersupport",
+          "data": {
+            "description": "Betriebssysteme, Geräte oder Anwendungen erhalten keine Sicherheitsupdates mehr."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 12",
+      "data": {
+        "kind": "weakness",
+        "code": "W 12",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.9, 5.23, 8.1"
+      },
+      "texts": {
+        "en": {
+          "title": "Incomplete inventory",
+          "data": {
+            "description": "Nobody knows every system, application and cloud service, so some are not protected."
+          }
+        },
+        "de": {
+          "title": "Unvollständiges Inventar",
+          "data": {
+            "description": "Niemand kennt alle Systeme, Anwendungen und Cloud-Dienste, und einzelne bleiben ungeschützt."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 13",
+      "data": {
+        "kind": "weakness",
+        "code": "W 13",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.20, 8.21, 8.9"
+      },
+      "texts": {
+        "en": {
+          "title": "Services reachable from the internet without need",
+          "data": {
+            "description": "Administration, remote access or test systems can be reached by everybody."
+          }
+        },
+        "de": {
+          "title": "Unnötig aus dem Internet erreichbare Dienste",
+          "data": {
+            "description": "Administration, Fernzugriff oder Testsysteme sind für alle erreichbar."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 14",
+      "data": {
+        "kind": "weakness",
+        "code": "W 14",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": false,
+        "affects_a": false,
+        "typical_controls": "8.24, 7.10, 5.14"
+      },
+      "texts": {
+        "en": {
+          "title": "Unencrypted data",
+          "data": {
+            "description": "Laptops, media, backups or connections are not encrypted."
+          }
+        },
+        "de": {
+          "title": "Unverschlüsselte Daten",
+          "data": {
+            "description": "Notebooks, Datenträger, Backups oder Verbindungen sind nicht verschlüsselt."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 15",
+      "data": {
+        "kind": "weakness",
+        "code": "W 15",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.17, 8.4, 8.24, 8.28"
+      },
+      "texts": {
+        "en": {
+          "title": "Credentials in code or documents",
+          "data": {
+            "description": "Passwords, keys or tokens are kept in scripts, tickets, wikis or repositories."
+          }
+        },
+        "de": {
+          "title": "Zugangsdaten in Code oder Dokumenten",
+          "data": {
+            "description": "Passwörter, Schlüssel oder Tokens stehen in Skripten, Tickets, Wikis oder Repositorys."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 16",
+      "data": {
+        "kind": "weakness",
+        "code": "W 16",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": false,
+        "typical_controls": "5.3, 8.2"
+      },
+      "texts": {
+        "en": {
+          "title": "Missing separation of duties",
+          "data": {
+            "description": "One person can request, approve and carry out something critical alone."
+          }
+        },
+        "de": {
+          "title": "Fehlende Funktionentrennung",
+          "data": {
+            "description": "Eine Person kann etwas Kritisches allein beantragen, freigeben und ausführen."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 17",
+      "data": {
+        "kind": "weakness",
+        "code": "W 17",
+        "source": "own",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "5.37, 5.2, 6.3"
+      },
+      "texts": {
+        "en": {
+          "title": "Knowledge held by one person",
+          "data": {
+            "description": "Only one person knows a system or procedure, and it is not written down."
+          }
+        },
+        "de": {
+          "title": "Wissen bei einer einzigen Person",
+          "data": {
+            "description": "Nur eine Person kennt ein System oder einen Ablauf, und nichts ist dokumentiert."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 18",
+      "data": {
+        "kind": "weakness",
+        "code": "W 18",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.19, 5.20, 5.22"
+      },
+      "texts": {
+        "en": {
+          "title": "Supplier not assessed",
+          "data": {
+            "description": "A supplier has access or runs a service, and its security was never looked at or agreed."
+          }
+        },
+        "de": {
+          "title": "Nicht beurteilter Lieferant",
+          "data": {
+            "description": "Ein Lieferant hat Zugriff oder betreibt einen Dienst, und seine Sicherheit wurde nie beurteilt oder vereinbart."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 19",
+      "data": {
+        "kind": "weakness",
+        "code": "W 19",
+        "source": "own",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.32, 8.31, 8.29"
+      },
+      "texts": {
+        "en": {
+          "title": "Uncontrolled changes",
+          "data": {
+            "description": "Changes go live without a test, an approval or a way back."
+          }
+        },
+        "de": {
+          "title": "Unkontrollierte Änderungen",
+          "data": {
+            "description": "Änderungen gehen ohne Test, Freigabe oder Rückweg live."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 20",
+      "data": {
+        "kind": "weakness",
+        "code": "W 20",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "5.2, 5.9, 5.4"
+      },
+      "texts": {
+        "en": {
+          "title": "Unclear responsibilities",
+          "data": {
+            "description": "Nobody is named for a system, a risk or a task, so it is left undone."
+          }
+        },
+        "de": {
+          "title": "Unklare Zuständigkeiten",
+          "data": {
+            "description": "Für ein System, ein Risiko oder eine Aufgabe ist niemand benannt, und es bleibt liegen."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 21",
+      "data": {
+        "kind": "weakness",
+        "code": "W 21",
+        "source": "own",
+        "affects_c": false,
+        "affects_i": false,
+        "affects_a": true,
+        "typical_controls": "5.24, 5.29, 5.30"
+      },
+      "texts": {
+        "en": {
+          "title": "No exercised plan for emergencies",
+          "data": {
+            "description": "There is no plan for an outage or attack, or nobody ever tried it."
+          }
+        },
+        "de": {
+          "title": "Kein geübter Notfallplan",
+          "data": {
+            "description": "Für einen Ausfall oder Angriff gibt es keinen Plan, oder niemand hat ihn je geübt."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 22",
+      "data": {
+        "kind": "weakness",
+        "code": "W 22",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "7.1, 7.2, 7.3, 7.4"
+      },
+      "texts": {
+        "en": {
+          "title": "Weak physical access control",
+          "data": {
+            "description": "Visitors, keys or doors are not controlled, and rooms can be entered unnoticed."
+          }
+        },
+        "de": {
+          "title": "Schwacher Zutrittsschutz",
+          "data": {
+            "description": "Besucher, Schlüssel oder Türen werden nicht kontrolliert, und Räume lassen sich unbemerkt betreten."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 23",
+      "data": {
+        "kind": "weakness",
+        "code": "W 23",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": false,
+        "affects_a": false,
+        "typical_controls": "7.14, 8.10, 7.10"
+      },
+      "texts": {
+        "en": {
+          "title": "Unsafe disposal",
+          "data": {
+            "description": "Devices, media or paper leave the organisation with readable information."
+          }
+        },
+        "de": {
+          "title": "Unsichere Entsorgung",
+          "data": {
+            "description": "Geräte, Datenträger oder Papier verlassen die Organisation mit lesbaren Informationen."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 24",
+      "data": {
+        "kind": "weakness",
+        "code": "W 24",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.25, 8.26, 8.28, 8.29"
+      },
+      "texts": {
+        "en": {
+          "title": "Errors in own software",
+          "data": {
+            "description": "Input is not checked, or components with known vulnerabilities are built in."
+          }
+        },
+        "de": {
+          "title": "Fehler in eigener Software",
+          "data": {
+            "description": "Eingaben werden nicht geprüft, oder Komponenten mit bekannten Schwachstellen sind eingebaut."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 25",
+      "data": {
+        "kind": "weakness",
+        "code": "W 25",
+        "source": "own",
+        "affects_c": true,
+        "affects_i": false,
+        "affects_a": false,
+        "typical_controls": "5.10, 5.23, 8.12, 8.23"
+      },
+      "texts": {
+        "en": {
+          "title": "Use of unapproved services",
+          "data": {
+            "description": "Staff use cloud or AI services nobody checked, and put internal information into them."
+          }
+        },
+        "de": {
+          "title": "Nutzung nicht freigegebener Dienste",
+          "data": {
+            "description": "Mitarbeitende nutzen ungeprüfte Cloud- oder KI-Dienste und geben interne Informationen ein."
+          }
+        }
+      }
+    },
+    {
+      "key": "W 26",
+      "data": {
+        "kind": "weakness",
+        "code": "W 26",
+        "source": "own",
+        "affects_c": false,
+        "affects_i": true,
+        "affects_a": true,
+        "typical_controls": "8.20, 8.22, 8.9"
+      },
+      "texts": {
+        "en": {
+          "title": "Control systems in the office network",
+          "data": {
+            "description": "Industrial or building control systems can be reached from the office network or from outside."
+          }
+        },
+        "de": {
+          "title": "Steuerungsanlagen im Büronetz",
+          "data": {
+            "description": "Industrie- oder Gebäudesteuerungen sind aus dem Büronetz oder von aussen erreichbar."
+          }
+        }
+      }
+    }
+  ]
+}

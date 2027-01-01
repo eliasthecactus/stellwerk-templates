@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.17", "A.5.24", "A.5.25", "A.6.3", "A.6.8"],
+  "keywords": {
+    "en": ["social engineering", "vishing", "deepfake", "fake support", "phone scam", "voice clone", "help desk fraud"],
+    "de": ["Social Engineering", "Vishing", "Deepfake", "falscher Support", "Telefonbetrug", "geklonte Stimme", "Betrugsanruf"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "yearly" }
+}

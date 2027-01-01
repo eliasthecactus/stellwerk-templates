@@ -1,0 +1,274 @@
+{
+  "register": "bc_exercises",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "continuity",
+  "keywords": {
+    "en": [
+      "tabletop",
+      "scenario",
+      "emergency drill",
+      "test",
+      "restore test"
+    ],
+    "de": [
+      "Tabletop",
+      "Szenario",
+      "Notfallübung",
+      "Test",
+      "Restore-Test"
+    ]
+  },
+  "texts": {
+    "en": {
+      "title": "Exercise scenarios",
+      "description": "10 exercises for continuity plans and playbooks, from a walk through the plan to a real restore, each with a scenario to read out and its objectives."
+    },
+    "de": {
+      "title": "Übungsszenarien",
+      "description": "10 Übungen für Kontinuitätspläne und Playbooks, vom Durchgehen des Plans bis zur echten Wiederherstellung, je mit Szenario zum Vorlesen und Zielen."
+    }
+  },
+  "entries": [
+    {
+      "key": "ransomware",
+      "data": {
+        "kind": "tabletop"
+      },
+      "texts": {
+        "en": {
+          "title": "Tabletop: ransomware on a Monday morning",
+          "data": {
+            "scenario": "At 6.45 the first employee reports files that do not open. By 7.10 there are twenty reports and a note with a demand. Mail still works. At 9.00 a journalist calls.",
+            "objectives": "Who decides to disconnect? Are the backups safe? Who informs whom, over which channel?",
+            "participants": "Crisis team, IT, communication"
+          }
+        },
+        "de": {
+          "title": "Tabletop: Ransomware am Montagmorgen",
+          "data": {
+            "scenario": "Um 6.45 Uhr meldet die erste Person Dateien, die sich nicht öffnen lassen. Um 7.10 Uhr sind es zwanzig Meldungen und eine Forderung. Mail funktioniert noch. Um 9.00 Uhr ruft ein Journalist an.",
+            "objectives": "Wer entscheidet über das Trennen? Sind die Backups sicher? Wer informiert wen, über welchen Kanal?",
+            "participants": "Krisenstab, IT, Kommunikation"
+          }
+        }
+      }
+    },
+    {
+      "key": "cloud-outage",
+      "data": {
+        "kind": "tabletop"
+      },
+      "texts": {
+        "en": {
+          "title": "Tabletop: the cloud is down",
+          "data": {
+            "scenario": "Sign-in, mail and files of the cloud provider have been down for three hours. The provider names no time. Payroll is due today.",
+            "objectives": "What still works? How do we reach each other? Which work is done by hand?",
+            "participants": "Crisis team, IT, communication"
+          }
+        },
+        "de": {
+          "title": "Tabletop: Die Cloud steht still",
+          "data": {
+            "scenario": "Anmeldung, Mail und Dateien des Cloud-Anbieters sind seit drei Stunden ausgefallen. Der Anbieter nennt keinen Zeitpunkt. Heute ist der Lohnlauf fällig.",
+            "objectives": "Was geht noch? Wie erreichen wir einander? Welche Arbeit erledigen wir von Hand?",
+            "participants": "Krisenstab, IT, Kommunikation"
+          }
+        }
+      }
+    },
+    {
+      "key": "payment-fraud",
+      "data": {
+        "kind": "tabletop"
+      },
+      "texts": {
+        "en": {
+          "title": "Tabletop: the wrong account",
+          "data": {
+            "scenario": "A supplier asks why its invoice is still open. It was paid eight days ago, to an account somebody had changed by mail.",
+            "objectives": "Who calls the bank? Which mailbox was read? What changes in the procedure?",
+            "participants": "Finance, IT, management"
+          }
+        },
+        "de": {
+          "title": "Tabletop: Das falsche Konto",
+          "data": {
+            "scenario": "Ein Lieferant fragt, weshalb seine Rechnung offen ist. Sie wurde vor acht Tagen bezahlt, auf ein Konto, das jemand per Mail geändert hatte.",
+            "objectives": "Wer ruft die Bank an? Welches Postfach wurde mitgelesen? Was ändert sich am Ablauf?",
+            "participants": "Finanzen, IT, Geschäftsleitung"
+          }
+        }
+      }
+    },
+    {
+      "key": "data-breach",
+      "data": {
+        "kind": "tabletop"
+      },
+      "texts": {
+        "en": {
+          "title": "Tabletop: data of customers on the internet",
+          "data": {
+            "scenario": "A stranger writes that a folder with customer data can be opened without a password. They attach three files as proof.",
+            "objectives": "When does the deadline start? Who assesses the risk? What do we tell those affected?",
+            "participants": "Data protection, IT, communication"
+          }
+        },
+        "de": {
+          "title": "Tabletop: Kundendaten im Internet",
+          "data": {
+            "scenario": "Eine unbekannte Person schreibt, ein Ordner mit Kundendaten lasse sich ohne Passwort öffnen. Als Beweis hängen drei Dateien an.",
+            "objectives": "Wann beginnt die Frist? Wer beurteilt das Risiko? Was sagen wir den Betroffenen?",
+            "participants": "Datenschutz, IT, Kommunikation"
+          }
+        }
+      }
+    },
+    {
+      "key": "building",
+      "data": {
+        "kind": "tabletop"
+      },
+      "texts": {
+        "en": {
+          "title": "Tabletop: the building is closed",
+          "data": {
+            "scenario": "After a fire in the basement nobody may enter the building for five days. Servers, paper files and devices are inside.",
+            "objectives": "Where do we work tomorrow? What is only in the building? Who speaks to customers?",
+            "participants": "Crisis team, IT, communication"
+          }
+        },
+        "de": {
+          "title": "Tabletop: Das Gebäude ist gesperrt",
+          "data": {
+            "scenario": "Nach einem Brand im Keller darf fünf Tage lang niemand ins Gebäude. Server, Akten und Geräte sind drinnen.",
+            "objectives": "Wo arbeiten wir morgen? Was gibt es nur im Gebäude? Wer spricht mit den Kunden?",
+            "participants": "Krisenstab, IT, Kommunikation"
+          }
+        }
+      }
+    },
+    {
+      "key": "power-cut",
+      "data": {
+        "kind": "simulation"
+      },
+      "texts": {
+        "en": {
+          "title": "Simulation: power cut of four hours",
+          "data": {
+            "scenario": "The mains supply of the site is switched off in a controlled way, or the exercise assumes it.",
+            "objectives": "Does the UPS last as long as planned? Do systems shut down in order and start again?",
+            "participants": "IT operations, building services"
+          }
+        },
+        "de": {
+          "title": "Simulation: Stromausfall von vier Stunden",
+          "data": {
+            "scenario": "Die Netzversorgung des Standorts wird kontrolliert abgeschaltet, oder die Übung nimmt es an.",
+            "objectives": "Hält die USV so lange wie geplant? Fahren Systeme geordnet herunter und wieder hoch?",
+            "participants": "IT-Betrieb, Gebäudetechnik"
+          }
+        }
+      }
+    },
+    {
+      "key": "restore-server",
+      "data": {
+        "kind": "restore"
+      },
+      "texts": {
+        "en": {
+          "title": "Restore: one critical server",
+          "data": {
+            "scenario": "A critical server is restored from the last backup to a separate environment.",
+            "objectives": "How long does it take? How much data is missing? Does the owner confirm that it works?",
+            "participants": "IT operations, owners of the systems"
+          }
+        },
+        "de": {
+          "title": "Restore: ein kritischer Server",
+          "data": {
+            "scenario": "Ein kritischer Server wird aus dem letzten Backup in einer getrennten Umgebung wiederhergestellt.",
+            "objectives": "Wie lange dauert es? Wie viele Daten fehlen? Bestätigt die verantwortliche Person, dass es funktioniert?",
+            "participants": "IT-Betrieb, Verantwortliche der Systeme"
+          }
+        }
+      }
+    },
+    {
+      "key": "restore-identity",
+      "data": {
+        "kind": "restore"
+      },
+      "texts": {
+        "en": {
+          "title": "Restore: the sign-in system",
+          "data": {
+            "scenario": "The sign-in system is rebuilt from backup in a separate environment, without help from the live one.",
+            "objectives": "Are keys, passwords and instructions at hand when nobody can sign in?",
+            "participants": "IT operations, owners of the systems"
+          }
+        },
+        "de": {
+          "title": "Restore: das Anmeldesystem",
+          "data": {
+            "scenario": "Das Anmeldesystem wird in einer getrennten Umgebung aus dem Backup aufgebaut, ohne Hilfe des produktiven.",
+            "objectives": "Sind Schlüssel, Passwörter und Anleitungen greifbar, wenn sich niemand anmelden kann?",
+            "participants": "IT-Betrieb, Verantwortliche der Systeme"
+          }
+        }
+      }
+    },
+    {
+      "key": "internet-failover",
+      "data": {
+        "kind": "failover"
+      },
+      "texts": {
+        "en": {
+          "title": "Failover: second internet line",
+          "data": {
+            "scenario": "The main line is disconnected during an announced window.",
+            "objectives": "Do all sites and services switch over by themselves? Who notices, and how?",
+            "participants": "IT operations, network provider"
+          }
+        },
+        "de": {
+          "title": "Failover: zweite Internetleitung",
+          "data": {
+            "scenario": "Die Hauptleitung wird in einem angekündigten Zeitfenster getrennt.",
+            "objectives": "Schalten alle Standorte und Dienste selbst um? Wer bemerkt es, und wie?",
+            "participants": "IT-Betrieb, Netzanbieter"
+          }
+        }
+      }
+    },
+    {
+      "key": "alarm",
+      "data": {
+        "kind": "walkthrough"
+      },
+      "texts": {
+        "en": {
+          "title": "Walkthrough: calling the crisis team",
+          "data": {
+            "scenario": "The crisis team is called without notice, by phone and outside office hours.",
+            "objectives": "Who was reached, and after how many minutes? Which numbers are wrong?",
+            "participants": "Crisis team and deputies"
+          }
+        },
+        "de": {
+          "title": "Durchgang: Alarmierung des Krisenstabs",
+          "data": {
+            "scenario": "Der Krisenstab wird ohne Ankündigung aufgeboten, telefonisch und ausserhalb der Bürozeit.",
+            "objectives": "Wer war erreichbar, und nach wie vielen Minuten? Welche Nummern stimmen nicht?",
+            "participants": "Krisenstab und Stellvertretungen"
+          }
+        }
+      }
+    }
+  ]
+}

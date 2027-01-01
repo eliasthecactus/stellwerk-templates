@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "ot",
+  "controls": ["A.5.29", "A.5.30", "A.5.37", "A.7.11", "A.8.14"],
+  "keywords": {
+    "en": ["OT", "control room failure", "local control", "power plant", "water supply", "on-site operation"],
+    "de": ["OT", "Ausfall Leitstelle", "Vor-Ort-Bedienung", "Kraftwerk", "Wasserversorgung", "Ortssteuerung"]
+  },
+  "data": { "kind": "bcp", "strategy": "manual", "exercise_frequency": "yearly" }
+}

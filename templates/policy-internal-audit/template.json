@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "governance",
+  "controls": ["A.5.35", "A.5.36", "A.8.34"],
+  "keywords": {
+    "en": ["audit programme", "auditor", "findings", "ISO 27001 9.2", "certification"],
+    "de": ["Auditprogramm", "Auditorin", "Auditor", "Feststellungen", "ISO 27001 9.2", "Zertifizierung"]
+  },
+  "data": { "doc_type": "procedure" }
+}

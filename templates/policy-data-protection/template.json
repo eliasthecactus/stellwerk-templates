@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "privacy",
+  "controls": ["A.5.9", "A.5.20", "A.5.31", "A.5.33", "A.5.34", "A.8.10", "A.8.11"],
+  "keywords": {
+    "en": ["DSG", "nDSG", "GDPR", "personal data", "processor", "privacy by design", "record of processing"],
+    "de": ["DSG", "nDSG", "DSGVO", "Personendaten", "Auftragsbearbeitung", "Privacy by Design", "Bearbeitungsverzeichnis"]
+  },
+  "data": { "doc_type": "policy" }
+}

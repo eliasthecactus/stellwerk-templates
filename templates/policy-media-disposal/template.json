@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "operations",
+  "controls": ["A.5.11", "A.7.10", "A.7.14", "A.8.10"],
+  "keywords": {
+    "en": ["secure erase", "shredder", "DIN 66399", "hard disk", "SSD", "USB stick", "recycling"],
+    "de": ["Sicheres Löschen", "Aktenvernichter", "DIN 66399", "Festplatte", "SSD", "USB-Stick", "Recycling"]
+  },
+  "data": { "doc_type": "procedure" }
+}

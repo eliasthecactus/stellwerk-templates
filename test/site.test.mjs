@@ -4,14 +4,14 @@ import os from 'node:os';
 import path from 'node:path';
 import { after, test } from 'node:test';
 import { markdown, plainText } from '../scripts/markdown.mjs';
-import { NAMES, buildSite, documentOf } from '../scripts/site.mjs';
-import { LANGUAGES, REGISTERS, readTemplates } from '../scripts/templates.mjs';
+import { NAMES, SET_NAMES, buildSite, documentOf } from '../scripts/site.mjs';
+import { LANGUAGES, REGISTERS, SET_REGISTERS, readTemplates } from '../scripts/templates.mjs';
 import { score, wordsOf } from '../site/search.js';
 
-const { topics, templates } = readTemplates(path.resolve(import.meta.dirname, '..'));
+const { topics, templates, sets } = readTemplates(path.resolve(import.meta.dirname, '..'));
 const dist = fs.mkdtempSync(path.join(os.tmpdir(), 'site-'));
 after(() => fs.rmSync(dist, { recursive: true }));
-buildSite(dist, { topics, templates, published: '2027-01-31T12:00:00.000Z' });
+buildSite(dist, { topics, templates, sets, published: '2027-01-31T12:00:00.000Z' });
 const read = (file) => fs.readFileSync(path.join(dist, file), 'utf8');
 const files = fs.readdirSync(dist, { recursive: true }).filter((f) => f.endsWith('.html'));
 
@@ -35,10 +35,12 @@ test('everything a template can hold has a name in both languages', () => {
     ...Object.entries(r.data).flat(2),
   ]);
   for (const key of used) for (const l of LANGUAGES) assert.ok(NAMES[key]?.[l], `${key} in ${l}`);
+  for (const [id, r] of Object.entries(SET_REGISTERS))
+    for (const key of ['name', ...r.texts]) for (const l of LANGUAGES) assert.ok(SET_NAMES[id]?.[key]?.[l], `${id}.${key} in ${l}`);
 });
 
 test('every template has a page in both languages, with all of its steps', () => {
-  assert.equal(files.length, 2 * (templates.length + 1));
+  assert.equal(files.length, 2 * (templates.length + sets.length + 1));
   for (const t of templates)
     for (const l of LANGUAGES) {
       const html = read(path.join(l === 'en' ? '' : l, t.id, 'index.html'));
@@ -47,6 +49,17 @@ test('every template has a page in both languages, with all of its steps', () =>
       // Formatting that was not understood would be left over as it is.
       assert.doesNotMatch(/<article>([^]*)<\/article>/.exec(html)[1], /\*\*|\{\{|^#|undefined/m, `${t.id} ${l}`);
       assert.doesNotMatch(documentOf(t, l), /\{\{|undefined/);
+    }
+});
+
+test('every set has a page in both languages, with all of its entries', () => {
+  for (const s of sets)
+    for (const l of LANGUAGES) {
+      const html = read(path.join(l === 'en' ? '' : l, s.id, 'index.html'));
+      assert.equal(html.match(/<section class="entry">/g).length, s.entries.length, `${s.id} ${l}`);
+      assert.doesNotMatch(html, /undefined/, `${s.id} ${l}`);
+      assert.equal(documentOf(s, l).match(/^## /gm).length, s.entries.length);
+      assert.doesNotMatch(documentOf(s, l), /undefined/);
     }
 });
 
@@ -78,6 +91,10 @@ test('the search finds a template by words of both languages and by its controls
   assert.equal(find('gehacktes Konto')[0], 'playbook-compromised-account');
   assert.equal(find('loesegeld')[0], 'playbook-ransomware');
   assert.deepEqual(find('ransomware zugvogel'), []);
+  // Short words are not looked for inside of others: "Risiken", "Standard".
+  assert.equal(find('KI')[0], 'policy-ai');
+  assert.deepEqual(find('NDA'), ['policy-confidentiality-agreement']);
+  assert.equal(find('homeoff')[0], 'policy-remote-work');
   const withControl = templates.filter((t) => t.controls.includes('A.8.13')).map((t) => t.id);
   assert.deepEqual(find('A.8.13').sort(), withControl.sort());
 });

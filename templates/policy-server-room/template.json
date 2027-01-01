@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "physical",
+  "controls": ["A.7.2", "A.7.3", "A.7.5", "A.7.6", "A.7.8", "A.7.11", "A.7.12", "A.7.13", "A.8.14"],
+  "keywords": {
+    "en": ["data centre", "UPS", "cooling", "cabling", "rack", "fire extinguishing", "maintenance"],
+    "de": ["Rechenzentrum", "USV", "Kühlung", "Verkabelung", "Rack", "Löschanlage", "Wartung", "Klimaanlage"]
+  },
+  "data": { "doc_type": "standard" }
+}

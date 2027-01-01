@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "access",
+  "controls": ["A.5.15", "A.5.18", "A.8.2", "A.8.5", "A.8.15", "A.8.18"],
+  "keywords": {
+    "en": ["privileged access", "PAM", "admin account", "tiering", "just in time", "break glass", "root"],
+    "de": ["Privilegierte Rechte", "PAM", "Administratorkonto", "Tiering", "Just in Time", "Notfallkonto", "root"]
+  },
+  "data": { "doc_type": "standard" }
+}

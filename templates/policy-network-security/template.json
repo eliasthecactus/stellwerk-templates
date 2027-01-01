@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "operations",
+  "controls": ["A.8.16", "A.8.20", "A.8.21", "A.8.22", "A.8.23"],
+  "keywords": {
+    "en": ["firewall", "segmentation", "VLAN", "Wi-Fi", "VPN", "web filter", "zero trust", "DMZ"],
+    "de": ["Firewall", "Segmentierung", "VLAN", "WLAN", "VPN", "Webfilter", "Zero Trust", "DMZ", "Netzwerkzonen"]
+  },
+  "data": { "doc_type": "standard" }
+}

@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "access",
+  "controls": ["A.5.16", "A.5.17", "A.8.5"],
+  "keywords": {
+    "en": ["password", "MFA", "2FA", "passkey", "FIDO2", "password manager", "single sign-on", "service account"],
+    "de": ["Passwort", "MFA", "2FA", "Passkey", "FIDO2", "Passwortmanager", "Single Sign-on", "Dienstkonto", "Authentisierung"]
+  },
+  "data": { "doc_type": "standard" }
+}

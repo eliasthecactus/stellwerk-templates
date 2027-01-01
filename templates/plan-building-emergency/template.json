@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "physical",
+  "controls": ["A.5.5", "A.5.24", "A.5.29", "A.7.1", "A.7.5"],
+  "keywords": {
+    "en": ["fire alarm", "first aid", "evacuation", "assembly point", "gas", "emergency numbers", "118", "144"],
+    "de": ["Feueralarm", "Erste Hilfe", "Evakuation", "Sammelplatz", "Gas", "Notrufnummern", "118", "144"]
+  },
+  "data": { "kind": "crisis", "exercise_frequency": "yearly" }
+}

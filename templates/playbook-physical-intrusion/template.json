@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "physical",
+  "controls": ["A.5.24", "A.5.26", "A.5.28", "A.7.1", "A.7.2", "A.7.4", "A.7.5", "A.7.9"],
+  "keywords": {
+    "en": ["burglary", "theft", "intruder", "tailgating", "stolen device", "alarm"],
+    "de": ["Einbruch", "Diebstahl", "unbefugter Zutritt", "Eindringling", "gestohlenes Gerät", "Alarm"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "two_years" }
+}

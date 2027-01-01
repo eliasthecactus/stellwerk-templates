@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.24", "A.5.26", "A.5.28", "A.8.2", "A.8.13", "A.8.16", "A.8.20", "A.8.22"],
+  "keywords": {
+    "en": ["server hacked", "intrusion", "lateral movement", "web shell", "domain controller", "forensics"],
+    "de": ["Server gehackt", "Einbruch", "seitliche Ausbreitung", "Web Shell", "Domain Controller", "Forensik"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "yearly" }
+}

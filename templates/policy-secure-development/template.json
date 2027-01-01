@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "development",
+  "controls": ["A.5.8", "A.5.32", "A.8.4", "A.8.25", "A.8.26", "A.8.27", "A.8.28", "A.8.29", "A.8.30", "A.8.31"],
+  "keywords": {
+    "en": ["SDLC", "DevSecOps", "code review", "OWASP", "SBOM", "dependencies", "open source", "penetration test"],
+    "de": ["SDLC", "DevSecOps", "Code-Review", "OWASP", "SBOM", "Abhängigkeiten", "Open Source", "Penetrationstest"]
+  },
+  "data": { "doc_type": "standard" }
+}

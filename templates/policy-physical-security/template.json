@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "physical",
+  "controls": ["A.7.1", "A.7.2", "A.7.3", "A.7.4", "A.7.5", "A.7.6", "A.7.8"],
+  "keywords": {
+    "en": ["access control", "badge", "zones", "keys", "alarm", "building", "facility"],
+    "de": ["Zutrittskontrolle", "Badge", "Zonen", "Schlüssel", "Alarm", "Gebäude", "Schliessanlage"]
+  },
+  "data": { "doc_type": "policy" }
+}

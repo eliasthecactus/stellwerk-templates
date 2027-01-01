@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "people",
+  "controls": ["A.5.10", "A.6.7", "A.7.9", "A.8.1", "A.8.5", "A.8.20"],
+  "keywords": {
+    "en": ["home office", "telework", "train", "public Wi-Fi", "VPN", "coworking"],
+    "de": ["Homeoffice", "Telearbeit", "Zug", "öffentliches WLAN", "VPN", "Coworking", "mobiles Arbeiten"]
+  },
+  "data": { "doc_type": "policy" }
+}

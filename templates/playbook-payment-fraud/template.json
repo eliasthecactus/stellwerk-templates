@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.5", "A.5.14", "A.5.24", "A.5.26", "A.5.28", "A.6.3", "A.6.8"],
+  "keywords": {
+    "en": ["CEO fraud", "business email compromise", "BEC", "wrong transfer", "changed IBAN", "fake invoice"],
+    "de": ["CEO-Betrug", "CEO-Fraud", "Business Email Compromise", "falsche Überweisung", "geänderte IBAN", "Rechnungsbetrug"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "yearly" }
+}

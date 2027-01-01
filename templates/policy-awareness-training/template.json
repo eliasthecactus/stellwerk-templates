@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "people",
+  "controls": ["A.5.4", "A.6.3", "A.8.7"],
+  "keywords": {
+    "en": ["awareness", "e-learning", "phishing simulation", "security culture", "onboarding"],
+    "de": ["Awareness", "E-Learning", "Phishing-Simulation", "Sicherheitskultur", "Einführung", "Schulung"]
+  },
+  "data": { "doc_type": "policy" }
+}

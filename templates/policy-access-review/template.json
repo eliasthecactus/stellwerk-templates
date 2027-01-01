@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "access",
+  "controls": ["A.5.15", "A.5.16", "A.5.18", "A.8.2", "A.8.3"],
+  "keywords": {
+    "en": ["recertification", "access review", "entitlement", "orphaned accounts", "least privilege"],
+    "de": ["Rezertifizierung", "Berechtigungsprüfung", "verwaiste Konten", "Berechtigungen", "Need to know"]
+  },
+  "data": { "doc_type": "procedure" }
+}

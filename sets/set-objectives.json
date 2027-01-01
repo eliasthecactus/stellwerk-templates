@@ -1,0 +1,298 @@
+{
+  "register": "objectives",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "governance",
+  "keywords": {
+    "en": [
+      "goals",
+      "clause 6.2",
+      "KPI",
+      "measurable",
+      "targets"
+    ],
+    "de": [
+      "Ziele",
+      "Kapitel 6.2",
+      "Kennzahlen",
+      "messbar",
+      "Zielwerte"
+    ]
+  },
+  "texts": {
+    "en": {
+      "title": "Security objectives",
+      "description": "12 measurable objectives with a figure and a target to adapt, from patching to exercises (ISO/IEC 27001, 6.2). Choose few: three to five a year are enough."
+    },
+    "de": {
+      "title": "Sicherheitsziele",
+      "description": "12 messbare Ziele mit Messgrösse und anpassbarem Zielwert, von Updates bis Übungen (ISO/IEC 27001, 6.2). Wählen Sie wenige: drei bis fünf pro Jahr genügen."
+    }
+  },
+  "entries": [
+    {
+      "key": "mfa",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Multi-factor authentication everywhere",
+          "data": {
+            "description": "Every access from outside and every administrative account is protected by a second factor.",
+            "measure": "Share of accounts with MFA",
+            "target": "100%"
+          }
+        },
+        "de": {
+          "title": "Multi-Faktor-Authentifizierung überall",
+          "data": {
+            "description": "Jeder Zugriff von aussen und jedes administrative Konto ist mit einem zweiten Faktor geschützt.",
+            "measure": "Anteil der Konten mit MFA",
+            "target": "100%"
+          }
+        }
+      }
+    },
+    {
+      "key": "patching",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Critical updates in time",
+          "data": {
+            "description": "Critical vulnerabilities are closed within the agreed time.",
+            "measure": "Share of critical vulnerabilities closed within 7 days",
+            "target": "95%"
+          }
+        },
+        "de": {
+          "title": "Kritische Updates rechtzeitig",
+          "data": {
+            "description": "Kritische Schwachstellen werden innerhalb der vereinbarten Frist geschlossen.",
+            "measure": "Anteil der kritischen Schwachstellen, die innert 7 Tagen geschlossen sind",
+            "target": "95%"
+          }
+        }
+      }
+    },
+    {
+      "key": "restore",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Restoring is proven",
+          "data": {
+            "description": "Every critical system was restored from backup in a test.",
+            "measure": "Critical systems with a successful restore test in the last 12 months",
+            "target": "100%"
+          }
+        },
+        "de": {
+          "title": "Wiederherstellung ist bewiesen",
+          "data": {
+            "description": "Jedes kritische System wurde in einem Test aus dem Backup wiederhergestellt.",
+            "measure": "Kritische Systeme mit erfolgreichem Restore-Test in den letzten 12 Monaten",
+            "target": "100%"
+          }
+        }
+      }
+    },
+    {
+      "key": "training",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Everybody is trained",
+          "data": {
+            "description": "Everybody knows the rules and how to report.",
+            "measure": "Share of staff with completed yearly training",
+            "target": "95%"
+          }
+        },
+        "de": {
+          "title": "Alle sind geschult",
+          "data": {
+            "description": "Alle kennen die Regeln und wissen, wie man meldet.",
+            "measure": "Anteil der Mitarbeitenden mit abgeschlossener jährlicher Schulung",
+            "target": "95%"
+          }
+        }
+      }
+    },
+    {
+      "key": "reporting",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Phishing is reported",
+          "data": {
+            "description": "More people report a suspicious mail than click on it.",
+            "measure": "Reporting rate in the phishing simulation",
+            "target": "More than 50%"
+          }
+        },
+        "de": {
+          "title": "Phishing wird gemeldet",
+          "data": {
+            "description": "Mehr Personen melden eine verdächtige Mail, als darauf klicken.",
+            "measure": "Melderate in der Phishing-Simulation",
+            "target": "Mehr als 50%"
+          }
+        }
+      }
+    },
+    {
+      "key": "access-reviews",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Access is reviewed",
+          "data": {
+            "description": "The owners confirm the access to their systems every year.",
+            "measure": "Critical systems with an access review in the last 12 months",
+            "target": "100%"
+          }
+        },
+        "de": {
+          "title": "Zugriffe sind überprüft",
+          "data": {
+            "description": "Die Verantwortlichen bestätigen die Zugriffe auf ihre Systeme jedes Jahr.",
+            "measure": "Kritische Systeme mit Zugriffsüberprüfung in den letzten 12 Monaten",
+            "target": "100%"
+          }
+        }
+      }
+    },
+    {
+      "key": "suppliers",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Critical suppliers are assessed",
+          "data": {
+            "description": "We know how every critical supplier protects our information.",
+            "measure": "Critical suppliers with a current assessment",
+            "target": "100%"
+          }
+        },
+        "de": {
+          "title": "Kritische Lieferanten sind beurteilt",
+          "data": {
+            "description": "Wir wissen, wie jeder kritische Lieferant unsere Informationen schützt.",
+            "measure": "Kritische Lieferanten mit aktueller Beurteilung",
+            "target": "100%"
+          }
+        }
+      }
+    },
+    {
+      "key": "response-time",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Incidents are handled quickly",
+          "data": {
+            "description": "A report is looked at before it becomes damage.",
+            "measure": "Time from the report to the first action for high and critical incidents",
+            "target": "At most 1 hour"
+          }
+        },
+        "de": {
+          "title": "Vorfälle werden rasch bearbeitet",
+          "data": {
+            "description": "Eine Meldung wird angeschaut, bevor sie zum Schaden wird.",
+            "measure": "Zeit von der Meldung bis zur ersten Massnahme bei hohen und kritischen Vorfällen",
+            "target": "Höchstens 1 Stunde"
+          }
+        }
+      }
+    },
+    {
+      "key": "exercises",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Plans are exercised",
+          "data": {
+            "description": "Every plan for a critical process was tried out.",
+            "measure": "Exercises held compared with those planned",
+            "target": "100%"
+          }
+        },
+        "de": {
+          "title": "Pläne sind geübt",
+          "data": {
+            "description": "Jeder Plan für einen kritischen Prozess wurde ausprobiert.",
+            "measure": "Durchgeführte im Vergleich zu geplanten Übungen",
+            "target": "100%"
+          }
+        }
+      }
+    },
+    {
+      "key": "actions",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Corrective actions are finished on time",
+          "data": {
+            "description": "What was found is put right, and does not wait for the next audit.",
+            "measure": "Share of corrective actions finished on time",
+            "target": "90%"
+          }
+        },
+        "de": {
+          "title": "Korrekturmassnahmen sind termingerecht",
+          "data": {
+            "description": "Was gefunden wurde, wird behoben und wartet nicht bis zum nächsten Audit.",
+            "measure": "Anteil der termingerecht abgeschlossenen Korrekturmassnahmen",
+            "target": "90%"
+          }
+        }
+      }
+    },
+    {
+      "key": "unsupported",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "No systems without updates",
+          "data": {
+            "description": "Systems without support are replaced or separated.",
+            "measure": "Systems without vendor support and without an accepted risk",
+            "target": "0"
+          }
+        },
+        "de": {
+          "title": "Keine Systeme ohne Updates",
+          "data": {
+            "description": "Systeme ohne Support werden ersetzt oder getrennt.",
+            "measure": "Systeme ohne Herstellersupport und ohne akzeptiertes Risiko",
+            "target": "0"
+          }
+        }
+      }
+    },
+    {
+      "key": "availability",
+      "data": {},
+      "texts": {
+        "en": {
+          "title": "Critical services are available",
+          "data": {
+            "description": "The services the business depends on run as agreed.",
+            "measure": "Availability of critical services per month",
+            "target": "99.5%"
+          }
+        },
+        "de": {
+          "title": "Kritische Dienste sind verfügbar",
+          "data": {
+            "description": "Die Dienste, von denen der Betrieb abhängt, laufen wie vereinbart.",
+            "measure": "Verfügbarkeit der kritischen Dienste pro Monat",
+            "target": "99.5%"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "governance",
+  "controls": ["A.5.10", "A.5.12", "A.5.13", "A.5.14", "A.5.33", "A.8.3", "A.8.12"],
+  "keywords": {
+    "en": ["confidential", "internal", "public", "strictly confidential", "labelling", "sensitivity label"],
+    "de": ["Vertraulich", "intern", "öffentlich", "streng vertraulich", "Kennzeichnung", "Label", "Schutzbedarf"]
+  },
+  "data": { "doc_type": "policy" }
+}

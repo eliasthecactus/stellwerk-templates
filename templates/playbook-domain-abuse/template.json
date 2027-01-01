@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.5", "A.5.7", "A.5.14", "A.5.24", "A.5.26", "A.8.21"],
+  "keywords": {
+    "en": ["fake website", "typosquatting", "brand abuse", "spoofing", "DMARC", "fake profile", "domain hijacking"],
+    "de": ["Gefälschte Website", "Typosquatting", "Markenmissbrauch", "Spoofing", "DMARC", "falsches Profil", "Domain-Übernahme"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "two_years" }
+}

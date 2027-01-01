@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "privacy",
+  "controls": ["A.5.8", "A.5.31", "A.5.34", "A.8.11"],
+  "keywords": {
+    "en": ["DPIA", "DSFA", "high risk", "FDPIC", "privacy impact", "DSG 22"],
+    "de": ["DSFA", "DPIA", "hohes Risiko", "EDÖB", "DSG 22", "Folgenabschätzung"]
+  },
+  "data": { "doc_type": "procedure" }
+}

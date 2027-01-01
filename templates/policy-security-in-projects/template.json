@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "development",
+  "controls": ["A.5.8", "A.5.31", "A.8.25", "A.8.26", "A.8.27"],
+  "keywords": {
+    "en": ["project management", "HERMES", "security concept", "ISDP", "go-live", "acceptance"],
+    "de": ["Projektmanagement", "HERMES", "Sicherheitskonzept", "ISDS-Konzept", "Inbetriebnahme", "Abnahme", "Projekte"]
+  },
+  "data": { "doc_type": "procedure" }
+}

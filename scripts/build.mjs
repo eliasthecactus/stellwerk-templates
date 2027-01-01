@@ -7,19 +7,19 @@ import { isSealedBy, seal } from './seal.mjs';
 import { buildSite } from './site.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
-const { topics, templates, problems } = readTemplates(root);
+const { topics, templates, sets, problems } = readTemplates(root);
 if (problems.length) {
   console.error(problems.join('\n'));
   process.exit(1);
 }
 const published = process.env.PUBLISHED || new Date().toISOString();
-const catalogue = { format: FORMAT, published, topics, templates };
+const catalogue = { format: FORMAT, published, topics, templates, sets };
 const dist = path.join(root, 'dist');
 fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(path.join(dist, 'v1'), { recursive: true });
 fs.writeFileSync(path.join(dist, 'templates.json'), JSON.stringify(catalogue, null, 2) + '\n');
 buildSite(dist, catalogue);
-console.log(`${templates.length} templates of ${published}`);
+console.log(`${templates.length} templates and ${sets.length} sets of ${published}`);
 
 const key = process.env.TEMPLATES_SIGNING_KEY;
 if (!key) {

@@ -1,0 +1,12 @@
+{
+  "register": "policies",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "development",
+  "controls": ["A.5.34", "A.8.10", "A.8.11", "A.8.31", "A.8.33"],
+  "keywords": {
+    "en": ["masking", "anonymisation", "pseudonymisation", "synthetic data", "staging", "sandbox"],
+    "de": ["Maskierung", "Anonymisierung", "Pseudonymisierung", "synthetische Daten", "Staging", "Sandbox"]
+  },
+  "data": { "doc_type": "standard" }
+}

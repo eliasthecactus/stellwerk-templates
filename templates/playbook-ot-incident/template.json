@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "ot",
+  "controls": ["A.5.5", "A.5.24", "A.5.26", "A.5.29", "A.8.16", "A.8.20", "A.8.22"],
+  "keywords": {
+    "en": ["OT", "ICS", "SCADA", "PLC", "process control", "power plant", "critical infrastructure"],
+    "de": ["OT", "ICS", "SCADA", "SPS", "Leitsystem", "Kraftwerk", "kritische Infrastruktur", "Fernwirktechnik"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "yearly" }
+}

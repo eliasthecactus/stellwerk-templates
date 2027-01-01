@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "incidents",
+  "controls": ["A.5.24", "A.5.25", "A.5.28", "A.6.4", "A.6.5", "A.8.12", "A.8.15", "A.8.16"],
+  "keywords": {
+    "en": ["insider", "data theft by employee", "sabotage", "misuse of rights", "investigation", "evidence"],
+    "de": ["Innentäter", "Datendiebstahl durch Mitarbeitende", "Sabotage", "Missbrauch von Rechten", "Untersuchung", "Beweise"]
+  },
+  "data": { "kind": "playbook", "exercise_frequency": "two_years" }
+}

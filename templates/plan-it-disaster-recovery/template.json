@@ -1,0 +1,12 @@
+{
+  "register": "bc_plans",
+  "version": 1,
+  "updated": "2027-01-01",
+  "topic": "continuity",
+  "controls": ["A.5.29", "A.5.30", "A.8.6", "A.8.13", "A.8.14"],
+  "keywords": {
+    "en": ["DRP", "data centre failure", "restart", "recovery order", "RTO", "RPO", "failover"],
+    "de": ["DRP", "Ausfall Rechenzentrum", "Wiederanlauf", "Wiederherstellungsreihenfolge", "RTO", "RPO", "Failover"]
+  },
+  "data": { "kind": "drp", "strategy": "warm", "exercise_frequency": "yearly" }
+}
